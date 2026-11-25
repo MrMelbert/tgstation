@@ -1,0 +1,1091 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"aa" = (
+/obj/effect/spawner/structure/window/survival_pod,
+/turf/open/floor/plating{
+	dir = 8
+	},
+/area/space)
+"ab" = (
+/turf/open/floor/plating,
+/area/space)
+"ac" = (
+/turf/open/floor/mineral/plastitanium/pod/redlight,
+/area/space)
+"ad" = (
+/obj/machinery/suit_storage_unit/standard_unit,
+/obj/effect/turf_decal/bot/right,
+/turf/open/floor/mineral/plastitanium/pod/red,
+/area/space)
+"ae" = (
+/obj/effect/decal/cleanable/blood/old,
+/obj/structure/cable,
+/obj/structure/chair{
+	dir = 1
+	},
+/turf/open/floor/plating,
+/area/space)
+"af" = (
+/turf/open/floor/plating/airless{
+	dir = 8
+	},
+/area/space)
+"ag" = (
+/obj/machinery/power/shuttle_engine/heater{
+	dir = 8
+	},
+/obj/structure/window/reinforced/tinted/spawner/directional/east,
+/turf/open/floor/plating/airless{
+	dir = 8
+	},
+/area/space)
+"ah" = (
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/space)
+"ai" = (
+/obj/structure/reagent_dispensers/fueltank/large,
+/obj/effect/turf_decal/bot,
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/space)
+"aj" = (
+/turf/closed/wall/mineral/plastitanium,
+/area/space)
+"ak" = (
+/obj/machinery/suit_storage_unit/standard_unit,
+/obj/effect/turf_decal/bot/left,
+/turf/open/floor/mineral/plastitanium/pod/red,
+/area/space)
+"al" = (
+/obj/structure/cable,
+/obj/effect/spawner/structure/window/survival_pod,
+/turf/open/floor/plating{
+	dir = 8
+	},
+/area/space)
+"am" = (
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/effect/spawner/structure/window/survival_pod,
+/turf/open/floor/plating,
+/area/space)
+"an" = (
+/obj/structure/table/reinforced,
+/turf/open/floor/mineral/plastitanium/pod/red,
+/area/space)
+"ao" = (
+/obj/structure/handrail{
+	dir = 1
+	},
+/turf/open/floor/mineral/plastitanium/pod/light,
+/area/space)
+"ap" = (
+/obj/structure/reagent_dispensers/watertank/high,
+/obj/effect/turf_decal/bot,
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/space)
+"aq" = (
+/obj/structure/chair/comfy/shuttle{
+	dir = 4
+	},
+/turf/open/floor/mineral/titanium,
+/area/space)
+"ar" = (
+/obj/machinery/door/airlock/external/glass/ruin{
+	id_tag = "pirateportexternal"
+	},
+/turf/open/floor/mineral/plastitanium/pod/light,
+/area/space)
+"as" = (
+/obj/machinery/computer/shuttle/pirate{
+	dir = 8
+	},
+/turf/open/floor/mineral/titanium,
+/area/space)
+"at" = (
+/obj/structure/bed{
+	dir = 1
+	},
+/obj/structure/bed{
+	dir = 1;
+	pixel_y = 13
+	},
+/turf/open/floor/mineral/titanium,
+/area/space)
+"au" = (
+/obj/machinery/door/airlock/maintenance_hatch{
+	name = "Maintenance Room"
+	},
+/turf/open/floor/mineral/titanium/blue,
+/area/space)
+"av" = (
+/obj/structure/sink/directional/west,
+/obj/structure/mirror/directional/east,
+/turf/open/floor/mineral/titanium/blue,
+/area/space)
+"aw" = (
+/obj/machinery/computer/camera_advanced/shuttle_docker/syndicate/pirate{
+	y_offset = 11;
+	x_offset = -4;
+	view_range = 10;
+	dir = 8
+	},
+/turf/open/floor/mineral/titanium,
+/area/space)
+"ax" = (
+/obj/machinery/door/airlock/grunge,
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/space)
+"ay" = (
+/obj/structure/guncase,
+/turf/open/floor/mineral/plastitanium/pod/red,
+/area/space)
+"az" = (
+/obj/structure/cable,
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/space)
+"aA" = (
+/obj/structure/handrail{
+	dir = 1
+	},
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/space)
+"aB" = (
+/obj/machinery/computer/camera_advanced/syndie{
+	dir = 8
+	},
+/turf/open/floor/mineral/titanium,
+/area/space)
+"aC" = (
+/obj/machinery/computer/crew{
+	dir = 8
+	},
+/turf/open/floor/mineral/titanium,
+/area/space)
+"aD" = (
+/obj/effect/turf_decal/stripes/red/line,
+/obj/structure/cable,
+/turf/open/floor/mineral/titanium,
+/area/space)
+"aE" = (
+/obj/machinery/computer/records/medical/syndie,
+/turf/open/floor/mineral/titanium,
+/area/space)
+"aF" = (
+/obj/structure/handrail{
+	dir = 2
+	},
+/turf/open/floor/mineral/plastitanium/pod/light,
+/area/space)
+"aG" = (
+/obj/structure/handrail{
+	dir = 4
+	},
+/turf/open/floor/mineral/plastitanium/pod/light,
+/area/space)
+"aH" = (
+/turf/open/floor/white,
+/area/space)
+"aI" = (
+/obj/structure/cable,
+/turf/open/floor/plating,
+/area/space)
+"aJ" = (
+/obj/structure/cable,
+/obj/machinery/door/airlock/grunge,
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/space)
+"aK" = (
+/obj/machinery/atmospherics/components/unary/outlet_injector/layer2{
+	dir = 4;
+	on = 1
+	},
+/turf/open/floor/plating,
+/area/space)
+"aL" = (
+/obj/structure/dresser,
+/turf/open/floor/mineral/titanium,
+/area/space)
+"aM" = (
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/components/tank/air{
+	dir = 4
+	},
+/turf/open/floor/plating,
+/area/space)
+"aN" = (
+/obj/structure/toilet{
+	dir = 8;
+	name = "swirlie-inator 3000"
+	},
+/turf/open/floor/mineral/titanium/blue,
+/area/space)
+"aO" = (
+/obj/machinery/door/airlock/maintenance_hatch{
+	name = "Maintenance Room"
+	},
+/obj/effect/turf_decal/stripes/line{
+	dir = 8
+	},
+/obj/effect/turf_decal/stripes/line{
+	dir = 4
+	},
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/space)
+"aP" = (
+/obj/machinery/door/airlock/maintenance_hatch{
+	name = "Maintenance Room"
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/space)
+"aQ" = (
+/obj/machinery/door/airlock/grunge,
+/turf/open/floor/mineral/titanium,
+/area/space)
+"aR" = (
+/obj/effect/turf_decal/stripes/line{
+	dir = 9
+	},
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/space)
+"aS" = (
+/turf/closed/wall/mineral/plastitanium/nodiagonal,
+/area/space)
+"aT" = (
+/obj/machinery/computer/monitor{
+	dir = 1
+	},
+/turf/open/floor/mineral/titanium,
+/area/space)
+"aU" = (
+/obj/effect/spawner/structure/window/survival_pod,
+/turf/open/floor/plating,
+/area/space)
+"aV" = (
+/obj/machinery/power/shuttle_engine/large{
+	dir = 8
+	},
+/turf/open/floor/white,
+/area/space)
+"aW" = (
+/obj/effect/turf_decal/stripes/line{
+	dir = 10
+	},
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/space)
+"aX" = (
+/obj/effect/turf_decal/stripes/line{
+	dir = 6
+	},
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/space)
+"aY" = (
+/obj/machinery/power/terminal{
+	dir = 1
+	},
+/obj/machinery/power/port_gen/pacman/pre_loaded{
+	dir = 1
+	},
+/obj/effect/turf_decal/bot,
+/turf/open/floor/mineral/plastitanium/pod/dark{
+	dir = 1
+	},
+/area/space)
+"aZ" = (
+/turf/open/floor/mineral/titanium,
+/area/space)
+"ba" = (
+/obj/machinery/power/apc/auto_name/directional/north,
+/obj/structure/cable,
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/space)
+"bb" = (
+/obj/effect/turf_decal/stripes/line{
+	dir = 5
+	},
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/space)
+"bc" = (
+/obj/machinery/power/smes/ship,
+/obj/structure/cable,
+/obj/structure/cable,
+/obj/effect/turf_decal/bot,
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/space)
+"bd" = (
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/structure/cable,
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/space)
+"be" = (
+/obj/structure/closet/emcloset/anchored,
+/turf/open/floor/mineral/plastitanium/pod/light,
+/area/space)
+"bf" = (
+/obj/structure/closet/emcloset/anchored,
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/space)
+"bh" = (
+/obj/effect/turf_decal/stripes/red/line,
+/turf/open/floor/mineral/titanium,
+/area/space)
+"bi" = (
+/obj/structure/cable,
+/obj/effect/turf_decal/stripes/red/line,
+/turf/open/floor/mineral/titanium,
+/area/space)
+"bj" = (
+/obj/effect/turf_decal/stripes/red/line{
+	dir = 1
+	},
+/turf/open/floor/mineral/titanium,
+/area/space)
+"bk" = (
+/obj/structure/table/reinforced,
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/space)
+"bl" = (
+/obj/machinery/door/airlock/maintenance_hatch{
+	name = "Maintenance Room"
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/structure/cable,
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/space)
+"bm" = (
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/effect/turf_decal/stripes/red/line,
+/obj/structure/cable,
+/turf/open/floor/mineral/titanium,
+/area/space)
+
+(1,1,1) = {"
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+"}
+(2,1,1) = {"
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aV
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aV
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+"}
+(3,1,1) = {"
+aH
+aH
+aH
+aH
+aH
+aH
+aj
+af
+af
+aj
+ab
+ab
+aj
+aK
+aj
+af
+af
+aj
+aH
+aH
+aH
+aH
+aH
+aH
+"}
+(4,1,1) = {"
+aH
+aH
+aH
+aH
+aH
+aH
+aj
+ag
+ag
+aj
+ar
+ar
+aj
+am
+aj
+ag
+ag
+aj
+aH
+aH
+aH
+aH
+aH
+aH
+"}
+(5,1,1) = {"
+aH
+aH
+aH
+aH
+aH
+aH
+aj
+ab
+ab
+aj
+aF
+ao
+aj
+aM
+aj
+ab
+ab
+aj
+aH
+aH
+aH
+aH
+aH
+aH
+"}
+(6,1,1) = {"
+aH
+aH
+aH
+aH
+aH
+aH
+aj
+aj
+aO
+aj
+ar
+ar
+aj
+aP
+aj
+aO
+aj
+aj
+aH
+aH
+aH
+aH
+aH
+aH
+"}
+(7,1,1) = {"
+aH
+aH
+aH
+aH
+aH
+aH
+aj
+aN
+av
+au
+bj
+bm
+bl
+bd
+aR
+aW
+ap
+aj
+aH
+aH
+aH
+aH
+aH
+aH
+"}
+(8,1,1) = {"
+aH
+aH
+aH
+aH
+aH
+aH
+aS
+aj
+aj
+aj
+bj
+bm
+aj
+ba
+bb
+aX
+ai
+aj
+aH
+aH
+aH
+aH
+aH
+aH
+"}
+(9,1,1) = {"
+aH
+aH
+aH
+aH
+aH
+aH
+aU
+bk
+bk
+ah
+bj
+bm
+aj
+aj
+bc
+aY
+aj
+aj
+aH
+aH
+aH
+aH
+aH
+aH
+"}
+(10,1,1) = {"
+aH
+aH
+aH
+aH
+aH
+aH
+aU
+ah
+ah
+ah
+bj
+aD
+aS
+aS
+al
+aa
+aj
+aj
+aH
+aH
+aH
+aH
+aH
+aH
+"}
+(11,1,1) = {"
+aH
+aH
+aH
+aH
+aH
+aH
+aU
+bk
+bk
+ah
+bj
+aD
+bf
+aj
+aI
+ab
+aj
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+"}
+(12,1,1) = {"
+aH
+aH
+aH
+aH
+aH
+aH
+aS
+aj
+aS
+ah
+bj
+bi
+az
+aJ
+aI
+ae
+aj
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+"}
+(13,1,1) = {"
+aH
+aH
+aH
+aH
+aH
+aH
+ar
+aG
+ar
+ah
+bj
+bh
+aS
+aj
+aj
+aj
+aS
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+"}
+(14,1,1) = {"
+aH
+aH
+aH
+aH
+aH
+aH
+aj
+be
+aj
+ah
+bj
+bh
+aj
+ay
+ay
+aj
+aj
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+"}
+(15,1,1) = {"
+aH
+aH
+aH
+aH
+aH
+aH
+aj
+aj
+aS
+ah
+bj
+bh
+aQ
+ac
+ac
+an
+aj
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+"}
+(16,1,1) = {"
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aU
+bk
+ah
+bj
+bh
+aa
+ac
+ac
+an
+aj
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+"}
+(17,1,1) = {"
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aU
+bk
+ah
+bj
+bh
+aj
+ay
+ay
+aj
+aj
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+"}
+(18,1,1) = {"
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aS
+aj
+aj
+ax
+aa
+aj
+aj
+aj
+aj
+aj
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+"}
+(19,1,1) = {"
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aj
+aj
+ad
+ah
+aA
+aS
+aL
+at
+aj
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+"}
+(20,1,1) = {"
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aj
+ad
+ac
+ac
+ah
+aa
+aZ
+aZ
+aU
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+"}
+(21,1,1) = {"
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aU
+ac
+ac
+ac
+ah
+ax
+aZ
+aZ
+aU
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+"}
+(22,1,1) = {"
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aj
+ak
+ac
+ac
+ah
+aU
+aZ
+aZ
+aU
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+"}
+(23,1,1) = {"
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aj
+aj
+ak
+ah
+aA
+aj
+aL
+at
+aj
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+"}
+(24,1,1) = {"
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aj
+aj
+aj
+ax
+aa
+aS
+aj
+aj
+aj
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+"}
+(25,1,1) = {"
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aj
+aE
+aq
+aZ
+aZ
+aZ
+aq
+aT
+aj
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+"}
+(26,1,1) = {"
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aj
+aj
+aC
+aB
+aq
+aw
+as
+aj
+aj
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+"}
+(27,1,1) = {"
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aj
+aj
+aU
+aU
+aU
+aj
+aj
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+"}
+(28,1,1) = {"
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+"}
