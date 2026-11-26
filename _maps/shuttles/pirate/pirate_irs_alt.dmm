@@ -17,17 +17,13 @@
 /turf/open/floor/mineral/plastitanium/pod/red,
 /area/space)
 "ae" = (
-/obj/effect/decal/cleanable/blood/old,
-/obj/structure/cable,
-/obj/structure/chair{
+/obj/structure/cable{
 	dir = 1
 	},
-/turf/open/floor/plating,
-/area/space)
-"af" = (
-/turf/open/floor/plating/airless{
+/obj/structure/chair/e_chair{
 	dir = 8
 	},
+/turf/open/floor/mineral/plastitanium/pod/red,
 /area/space)
 "ag" = (
 /obj/machinery/power/shuttle_engine/heater{
@@ -41,11 +37,6 @@
 "ah" = (
 /turf/open/floor/mineral/plastitanium/pod/dark,
 /area/space)
-"ai" = (
-/obj/structure/reagent_dispensers/fueltank/large,
-/obj/effect/turf_decal/bot,
-/turf/open/floor/mineral/plastitanium/pod/dark,
-/area/space)
 "aj" = (
 /turf/closed/wall/mineral/plastitanium,
 /area/space)
@@ -55,8 +46,13 @@
 /turf/open/floor/mineral/plastitanium/pod/red,
 /area/space)
 "al" = (
-/obj/structure/cable,
 /obj/effect/spawner/structure/window/survival_pod,
+/obj/structure/cable{
+	dir = 1
+	},
+/obj/structure/cable{
+	dir = 1
+	},
 /turf/open/floor/plating{
 	dir = 8
 	},
@@ -77,9 +73,10 @@
 /turf/open/floor/mineral/plastitanium/pod/light,
 /area/space)
 "ap" = (
-/obj/structure/reagent_dispensers/watertank/high,
-/obj/effect/turf_decal/bot,
-/turf/open/floor/mineral/plastitanium/pod/dark,
+/obj/effect/turf_decal/stripes{
+	dir = 2
+	},
+/turf/open/floor/mineral/titanium/yellow,
 /area/space)
 "aq" = (
 /obj/structure/chair/comfy/shuttle{
@@ -100,25 +97,16 @@
 /turf/open/floor/mineral/titanium,
 /area/space)
 "at" = (
-/obj/structure/bed{
-	dir = 1
-	},
-/obj/structure/bed{
-	dir = 1;
-	pixel_y = 13
+/obj/effect/mob_spawn/ghost_role/human/pirate/irs/auditor{
+	dir = 4
 	},
 /turf/open/floor/mineral/titanium,
 /area/space)
-"au" = (
-/obj/machinery/door/airlock/maintenance_hatch{
-	name = "Maintenance Room"
-	},
-/turf/open/floor/mineral/titanium/blue,
-/area/space)
 "av" = (
-/obj/structure/sink/directional/west,
-/obj/structure/mirror/directional/east,
-/turf/open/floor/mineral/titanium/blue,
+/obj/machinery/piratepad,
+/turf/open/floor/mineral/plastitanium/pod/dark{
+	dir = 1
+	},
 /area/space)
 "aw" = (
 /obj/machinery/computer/camera_advanced/shuttle_docker/syndicate/pirate{
@@ -138,8 +126,10 @@
 /turf/open/floor/mineral/plastitanium/pod/red,
 /area/space)
 "az" = (
-/obj/structure/cable,
-/turf/open/floor/mineral/plastitanium/pod/dark,
+/obj/structure/cable{
+	dir = 1
+	},
+/turf/open/floor/mineral/plastitanium,
 /area/space)
 "aA" = (
 /obj/structure/handrail{
@@ -148,13 +138,7 @@
 /turf/open/floor/mineral/plastitanium/pod/dark,
 /area/space)
 "aB" = (
-/obj/machinery/computer/camera_advanced/syndie{
-	dir = 8
-	},
-/turf/open/floor/mineral/titanium,
-/area/space)
-"aC" = (
-/obj/machinery/computer/crew{
+/obj/machinery/computer/crew/syndie{
 	dir = 8
 	},
 /turf/open/floor/mineral/titanium,
@@ -162,11 +146,7 @@
 "aD" = (
 /obj/effect/turf_decal/stripes/red/line,
 /obj/structure/cable,
-/turf/open/floor/mineral/titanium,
-/area/space)
-"aE" = (
-/obj/machinery/computer/records/medical/syndie,
-/turf/open/floor/mineral/titanium,
+/turf/open/floor/mineral/plastitanium,
 /area/space)
 "aF" = (
 /obj/structure/handrail{
@@ -174,78 +154,29 @@
 	},
 /turf/open/floor/mineral/plastitanium/pod/light,
 /area/space)
-"aG" = (
-/obj/structure/handrail{
-	dir = 4
-	},
-/turf/open/floor/mineral/plastitanium/pod/light,
-/area/space)
 "aH" = (
 /turf/open/floor/white,
 /area/space)
-"aI" = (
-/obj/structure/cable,
-/turf/open/floor/plating,
-/area/space)
-"aJ" = (
-/obj/structure/cable,
-/obj/machinery/door/airlock/grunge,
-/turf/open/floor/mineral/plastitanium/pod/dark,
-/area/space)
-"aK" = (
-/obj/machinery/atmospherics/components/unary/outlet_injector/layer2{
-	dir = 4;
-	on = 1
-	},
-/turf/open/floor/plating,
-/area/space)
 "aL" = (
-/obj/structure/dresser,
+/obj/machinery/vending/clothing,
 /turf/open/floor/mineral/titanium,
 /area/space)
-"aM" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/components/tank/air{
-	dir = 4
-	},
-/turf/open/floor/plating,
-/area/space)
 "aN" = (
-/obj/structure/toilet{
-	dir = 8;
-	name = "swirlie-inator 3000"
-	},
-/turf/open/floor/mineral/titanium/blue,
-/area/space)
-"aO" = (
-/obj/machinery/door/airlock/maintenance_hatch{
-	name = "Maintenance Room"
-	},
-/obj/effect/turf_decal/stripes/line{
-	dir = 8
-	},
-/obj/effect/turf_decal/stripes/line{
+/obj/machinery/computer/piratepad_control{
 	dir = 4
 	},
-/turf/open/floor/mineral/plastitanium/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark{
+	dir = 1
+	},
 /area/space)
 "aP" = (
-/obj/machinery/door/airlock/maintenance_hatch{
-	name = "Maintenance Room"
-	},
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/turf/open/floor/mineral/plastitanium/pod/dark,
+/obj/structure/sink/directional/south,
+/turf/open/floor/mineral/titanium/blue,
 /area/space)
 "aQ" = (
 /obj/machinery/door/airlock/grunge,
 /turf/open/floor/mineral/titanium,
-/area/space)
-"aR" = (
-/obj/effect/turf_decal/stripes/line{
-	dir = 9
-	},
-/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/space)
 "aS" = (
 /turf/closed/wall/mineral/plastitanium/nodiagonal,
@@ -266,99 +197,313 @@
 	},
 /turf/open/floor/white,
 /area/space)
-"aW" = (
-/obj/effect/turf_decal/stripes/line{
-	dir = 10
-	},
-/turf/open/floor/mineral/plastitanium/pod/dark,
-/area/space)
 "aX" = (
-/obj/effect/turf_decal/stripes/line{
-	dir = 6
-	},
-/turf/open/floor/mineral/plastitanium/pod/dark,
-/area/space)
-"aY" = (
-/obj/machinery/power/terminal{
-	dir = 1
-	},
-/obj/machinery/power/port_gen/pacman/pre_loaded{
-	dir = 1
-	},
-/obj/effect/turf_decal/bot,
-/turf/open/floor/mineral/plastitanium/pod/dark{
-	dir = 1
-	},
+/turf/open/floor/mineral/titanium/yellow,
 /area/space)
 "aZ" = (
 /turf/open/floor/mineral/titanium,
 /area/space)
 "ba" = (
-/obj/machinery/power/apc/auto_name/directional/north,
-/obj/structure/cable,
-/turf/open/floor/mineral/plastitanium/pod/dark,
+/obj/structure/cable{
+	dir = 1
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/turf/open/floor/mineral/titanium/yellow,
 /area/space)
 "bb" = (
-/obj/effect/turf_decal/stripes/line{
-	dir = 5
+/obj/structure/cable{
+	dir = 1
 	},
-/turf/open/floor/mineral/plastitanium/pod/dark,
-/area/space)
-"bc" = (
-/obj/machinery/power/smes/ship,
-/obj/structure/cable,
-/obj/structure/cable,
-/obj/effect/turf_decal/bot,
-/turf/open/floor/mineral/plastitanium/pod/dark,
+/obj/machinery/power/apc/auto_name/directional/west,
+/turf/open/floor/mineral/titanium/yellow,
 /area/space)
 "bd" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/structure/cable,
-/turf/open/floor/mineral/plastitanium/pod/dark,
-/area/space)
-"be" = (
-/obj/structure/closet/emcloset/anchored,
-/turf/open/floor/mineral/plastitanium/pod/light,
+/obj/machinery/door/airlock/maintenance_hatch{
+	name = "Maintenance Room"
+	},
+/turf/open/floor/mineral/titanium/blue,
 /area/space)
 "bf" = (
-/obj/structure/closet/emcloset/anchored,
-/turf/open/floor/mineral/plastitanium/pod/dark,
+/turf/open/floor/mineral/plastitanium,
 /area/space)
 "bh" = (
 /obj/effect/turf_decal/stripes/red/line,
-/turf/open/floor/mineral/titanium,
+/turf/open/floor/mineral/plastitanium,
 /area/space)
 "bi" = (
-/obj/structure/cable,
 /obj/effect/turf_decal/stripes/red/line,
-/turf/open/floor/mineral/titanium,
+/obj/structure/cable{
+	dir = 1
+	},
+/turf/open/floor/mineral/plastitanium,
 /area/space)
 "bj" = (
 /obj/effect/turf_decal/stripes/red/line{
 	dir = 1
 	},
-/turf/open/floor/mineral/titanium,
+/turf/open/floor/mineral/plastitanium,
 /area/space)
 "bk" = (
-/obj/structure/table/reinforced,
-/turf/open/floor/mineral/plastitanium/pod/dark,
-/area/space)
-"bl" = (
-/obj/machinery/door/airlock/maintenance_hatch{
-	name = "Maintenance Room"
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/structure/cable,
-/turf/open/floor/mineral/plastitanium/pod/dark,
+/obj/structure/table/glass,
+/obj/item/defibrillator/loaded,
+/turf/open/floor/mineral/titanium/blue,
 /area/space)
 "bm" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/effect/turf_decal/stripes/red/line,
 /obj/structure/cable,
+/turf/open/floor/mineral/plastitanium,
+/area/space)
+"df" = (
+/obj/structure/safe,
+/turf/open/floor/mineral/plastitanium/pod/red,
+/area/space)
+"dA" = (
+/obj/structure/table/optable,
+/obj/machinery/vitals_reader/advanced/directional/north,
+/turf/open/floor/mineral/titanium/blue,
+/area/space)
+"fJ" = (
+/obj/machinery/computer/operating{
+	dir = 2
+	},
+/turf/open/floor/mineral/titanium/blue,
+/area/space)
+"gY" = (
+/obj/effect/spawner/structure/window/survival_pod{
+	dir = 1
+	},
+/turf/open/floor/plating{
+	dir = 1
+	},
+/area/space)
+"kH" = (
+/obj/structure/cable{
+	dir = 1
+	},
+/obj/effect/turf_decal/stripes{
+	dir = 2
+	},
+/turf/open/floor/mineral/titanium/yellow,
+/area/space)
+"lg" = (
+/obj/structure/cable{
+	dir = 1
+	},
+/turf/open/floor/mineral/plastitanium/pod/redlight,
+/area/space)
+"lA" = (
+/obj/effect/turf_decal/stripes{
+	dir = 1
+	},
+/turf/open/floor/mineral/plastitanium,
+/area/space)
+"pi" = (
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/effect/turf_decal/stripes/red/line,
+/obj/structure/cable,
+/obj/structure/handrail{
+	dir = 1
+	},
+/turf/open/floor/mineral/plastitanium,
+/area/space)
+"pk" = (
+/obj/structure/table/glass,
+/obj/machinery/defibrillator_mount/directional/west,
+/obj/effect/spawner/surgery_tray/full,
+/turf/open/floor/mineral/titanium/blue,
+/area/space)
+"qe" = (
+/obj/effect/spawner/structure/window/survival_pod,
+/obj/structure/cable{
+	dir = 1
+	},
+/turf/open/floor/plating{
+	dir = 8
+	},
+/area/space)
+"sk" = (
+/obj/effect/turf_decal/bot{
+	dir = 1
+	},
+/obj/machinery/power/smes/ship{
+	dir = 1
+	},
+/obj/structure/cable{
+	dir = 1
+	},
+/turf/open/floor/mineral/plastitanium/pod/dark{
+	dir = 1
+	},
+/area/space)
+"tj" = (
+/obj/machinery/atmospherics/components/tank/air{
+	dir = 8
+	},
+/turf/open/floor/mineral/titanium/yellow,
+/area/space)
+"zr" = (
+/obj/machinery/computer/camera_advanced/syndie{
+	dir = 2
+	},
 /turf/open/floor/mineral/titanium,
+/area/space)
+"zM" = (
+/turf/open/floor/catwalk_floor/titanium,
+/area/space)
+"AB" = (
+/obj/structure/cable{
+	dir = 1
+	},
+/turf/open/floor/mineral/plastitanium/pod/dark{
+	dir = 1
+	},
+/area/space)
+"BB" = (
+/obj/structure/rack,
+/turf/open/floor/plating,
+/area/space)
+"Co" = (
+/obj/structure/reagent_dispensers/fueltank,
+/turf/open/floor/plating,
+/area/space)
+"FQ" = (
+/obj/machinery/door/airlock/grunge,
+/turf/open/floor/mineral/plastitanium/pod/red,
+/area/space)
+"Gc" = (
+/obj/effect/mob_spawn/ghost_role/human/pirate/irs{
+	dir = 8
+	},
+/turf/open/floor/mineral/titanium,
+/area/space)
+"GP" = (
+/obj/machinery/shuttle_scrambler,
+/turf/open/floor/mineral/plastitanium/pod/red,
+/area/space)
+"HC" = (
+/obj/structure/closet/crate/freezer/blood,
+/obj/machinery/iv_drip,
+/turf/open/floor/mineral/titanium/blue,
+/area/space)
+"Jd" = (
+/obj/structure/dresser,
+/obj/structure/mirror/directional/west,
+/turf/open/floor/mineral/titanium,
+/area/space)
+"Jj" = (
+/turf/open/floor/mineral/titanium/blue,
+/area/space)
+"Jy" = (
+/obj/machinery/loot_locator,
+/turf/open/floor/mineral/plastitanium/pod/dark{
+	dir = 1
+	},
+/area/space)
+"Kd" = (
+/obj/machinery/power/terminal{
+	dir = 4
+	},
+/obj/machinery/power/port_gen/pacman/pre_loaded,
+/obj/structure/cable{
+	dir = 1
+	},
+/turf/open/floor/mineral/plastitanium/pod/dark{
+	dir = 1
+	},
+/area/space)
+"Ld" = (
+/obj/effect/turf_decal/stripes{
+	dir = 9
+	},
+/turf/open/floor/mineral/plastitanium,
+/area/space)
+"Ne" = (
+/obj/structure/cable{
+	dir = 1
+	},
+/turf/open/floor/mineral/plastitanium/pod/red,
+/area/space)
+"Ni" = (
+/obj/effect/turf_decal/stripes/red/line,
+/obj/structure/handrail{
+	dir = 1
+	},
+/turf/open/floor/mineral/plastitanium,
+/area/space)
+"NL" = (
+/obj/machinery/door/airlock/maintenance_hatch{
+	name = "Maintenance Room"
+	},
+/turf/open/floor/plating,
+/area/space)
+"OS" = (
+/obj/structure/table/glass,
+/obj/item/storage/medkit{
+	pixel_y = -1
+	},
+/turf/open/floor/mineral/titanium/blue,
+/area/space)
+"Rb" = (
+/obj/machinery/computer/records/medical/syndie{
+	dir = 8
+	},
+/turf/open/floor/mineral/titanium,
+/area/space)
+"RA" = (
+/turf/open/floor/mineral/plastitanium/pod/dark{
+	dir = 1
+	},
+/area/space)
+"Uj" = (
+/obj/structure/reagent_dispensers/watertank,
+/turf/open/floor/plating,
+/area/space)
+"UF" = (
+/obj/machinery/door/airlock/grunge,
+/turf/open/floor/mineral/titanium/blue,
+/area/space)
+"UN" = (
+/obj/structure/mirror/directional/east,
+/obj/structure/toilet{
+	dir = 8
+	},
+/turf/open/floor/mineral/titanium/blue,
+/area/space)
+"Yk" = (
+/obj/effect/turf_decal/stripes{
+	dir = 4
+	},
+/turf/open/floor/plating,
+/area/space)
+"YD" = (
+/obj/machinery/door/airlock/maintenance_hatch{
+	name = "Maintenance Room"
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/structure/cable,
+/turf/open/floor/mineral/titanium/yellow,
+/area/space)
+"Zz" = (
+/obj/effect/turf_decal/stripes{
+	dir = 8
+	},
+/turf/open/floor/mineral/plastitanium,
+/area/space)
+"ZP" = (
+/obj/machinery/atmospherics/components/unary/outlet_injector/layer2{
+	dir = 4;
+	on = 1
+	},
+/obj/effect/turf_decal/stripes{
+	dir = 4
+	},
+/turf/open/floor/plating,
 /area/space)
 
 (1,1,1) = {"
@@ -396,7 +541,6 @@ aH
 aH
 aH
 aH
-aV
 aH
 aH
 aH
@@ -404,7 +548,8 @@ aH
 aH
 aH
 aH
-aV
+aH
+aH
 aH
 aH
 aH
@@ -420,18 +565,18 @@ aH
 aH
 aH
 aH
-aj
-af
-af
-aj
-ab
-ab
-aj
-aK
-aj
-af
-af
-aj
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
 aH
 aH
 aH
@@ -446,18 +591,18 @@ aH
 aH
 aH
 aH
+aH
+aH
+aH
 aj
-ag
-ag
+Yk
+Yk
 aj
-ar
-ar
+ZP
 aj
-am
-aj
-ag
-ag
-aj
+aH
+aH
+aH
 aH
 aH
 aH
@@ -472,18 +617,18 @@ aH
 aH
 aH
 aH
+aH
+aH
 aj
-ab
-ab
 aj
-aF
-ao
+ar
+ar
 aj
-aM
+am
+aS
 aj
-ab
-ab
-aj
+aH
+aH
 aH
 aH
 aH
@@ -496,23 +641,23 @@ aH
 aH
 aH
 aH
+aV
 aH
-aH
 aj
 aj
-aO
 aj
-ar
-ar
+aj
+aF
+ao
 aj
 aP
+UN
 aj
-aO
+aj
 aj
 aj
 aH
-aH
-aH
+aV
 aH
 aH
 aH
@@ -520,130 +665,130 @@ aH
 (7,1,1) = {"
 aH
 aH
+aj
 aH
 aH
-aH
-aH
+aj
 aj
 aN
 av
-au
-bj
-bm
-bl
+aj
+ar
+ar
+aj
 bd
-aR
-aW
+aj
+aj
 ap
+Kd
 aj
 aH
 aH
-aH
-aH
+aj
 aH
 aH
 "}
 (8,1,1) = {"
 aH
 aH
-aH
-aH
-aH
-aH
-aS
 aj
+ag
+ag
 aj
-aj
+Jy
+Ld
+Zz
+Zz
 bj
 bm
-aj
+YD
 ba
 bb
 aX
-ai
+ap
+sk
 aj
-aH
-aH
-aH
-aH
+ag
+ag
+aj
 aH
 aH
 "}
 (9,1,1) = {"
 aH
 aH
-aH
-aH
-aH
-aH
-aU
-bk
-bk
-ah
+aj
+ab
+ab
+NL
+RA
+lA
+bf
+bf
 bj
-bm
+pi
 aj
+tj
+aX
+aX
+kH
+AB
+NL
+ab
+ab
 aj
-bc
-aY
-aj
-aj
-aH
-aH
-aH
-aH
 aH
 aH
 "}
 (10,1,1) = {"
 aH
 aH
-aH
-aH
-aH
-aH
-aU
-ah
-ah
-ah
+aj
+BB
+ab
+aj
+aj
+aj
+aj
+aj
 bj
 aD
-aS
+aj
 aS
 al
-aa
+aj
+qe
 aj
 aj
-aH
-aH
-aH
-aH
+ab
+BB
+aj
 aH
 aH
 "}
 (11,1,1) = {"
 aH
 aH
-aH
-aH
-aH
-aH
-aU
+aj
+aj
+Uj
+aj
+fJ
+pk
 bk
-bk
-ah
+aj
 bj
 aD
 bf
+FQ
+Ne
+ac
+lg
+an
 aj
-aI
-ab
+Co
 aj
-aH
-aH
-aH
-aH
-aH
+aj
 aH
 aH
 "}
@@ -651,24 +796,24 @@ aH
 aH
 aH
 aH
-aH
-aH
-aH
 aS
+gY
 aj
-aS
-ah
+dA
+Jj
+Jj
+UF
 bj
 bi
 az
-aJ
-aI
+qe
+Ne
 ae
+Ne
 aj
-aH
-aH
-aH
-aH
+aj
+aU
+aS
 aH
 aH
 aH
@@ -679,20 +824,20 @@ aH
 aH
 aH
 aH
-aH
-ar
-aG
-ar
-ah
+aj
+aj
+Jj
+Jj
+aa
 bj
 bh
+aj
+aS
 aS
 aj
 aj
 aj
-aS
-aH
-aH
+aj
 aH
 aH
 aH
@@ -706,18 +851,18 @@ aH
 aH
 aH
 aH
+aS
+Jj
+HC
 aj
-be
-aj
-ah
 bj
-bh
+Ni
 aj
-ay
-ay
+GP
+an
+an
 aj
 aj
-aH
 aH
 aH
 aH
@@ -732,18 +877,18 @@ aH
 aH
 aH
 aH
-aj
-aj
 aS
-ah
+UF
+aa
+aj
 bj
 bh
 aQ
 ac
 ac
-an
+ac
+ay
 aj
-aH
 aH
 aH
 aH
@@ -758,18 +903,18 @@ aH
 aH
 aH
 aH
-aH
-aU
-bk
-ah
+aS
+Jj
+Jj
+aa
 bj
 bh
 aa
 ac
 ac
-an
+ac
+ay
 aj
-aH
 aH
 aH
 aH
@@ -784,18 +929,18 @@ aH
 aH
 aH
 aH
-aH
-aU
-bk
-ah
+aj
+OS
+OS
+aa
 bj
 bh
 aj
-ay
-ay
+df
+an
+an
 aj
 aj
-aH
 aH
 aH
 aH
@@ -810,18 +955,18 @@ aH
 aH
 aH
 aH
-aH
+aj
+aS
+aj
+aS
+aa
+ax
+aj
+aS
 aS
 aj
 aj
-ax
-aa
 aj
-aj
-aj
-aj
-aj
-aH
 aH
 aH
 aH
@@ -845,8 +990,8 @@ aA
 aS
 aL
 at
+Jd
 aj
-aH
 aH
 aH
 aH
@@ -869,10 +1014,10 @@ ac
 ac
 ah
 aa
-aZ
-aZ
+zM
+zM
+zM
 aU
-aH
 aH
 aH
 aH
@@ -894,11 +1039,11 @@ ac
 ac
 ac
 ah
-ax
+aQ
 aZ
 aZ
-aU
-aH
+aZ
+aj
 aH
 aH
 aH
@@ -921,10 +1066,10 @@ ac
 ac
 ah
 aU
-aZ
-aZ
+zM
+zM
+zM
 aU
-aH
 aH
 aH
 aH
@@ -947,10 +1092,10 @@ ak
 ah
 aA
 aj
-aL
-at
+Gc
+Gc
+Gc
 aj
-aH
 aH
 aH
 aH
@@ -970,13 +1115,13 @@ aH
 aj
 aj
 aj
-ax
 aa
+ax
+aS
+aS
 aS
 aj
 aj
-aj
-aH
 aH
 aH
 aH
@@ -993,10 +1138,10 @@ aH
 aH
 aH
 aH
+aH
 aj
-aE
+zr
 aq
-aZ
 aZ
 aZ
 aq
@@ -1019,11 +1164,11 @@ aH
 aH
 aH
 aH
+aH
 aj
 aj
-aC
 aB
-aq
+Rb
 aw
 as
 aj
@@ -1046,9 +1191,9 @@ aH
 aH
 aH
 aH
+aH
 aj
 aj
-aU
 aU
 aU
 aj
