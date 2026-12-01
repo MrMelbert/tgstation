@@ -24,7 +24,7 @@
 	name = "pirate ship (The Space Toolbox)"
 
 /datum/map_template/shuttle/pirate/irs
-	suffix = "irs"
+	suffix = "irs_alt"
 	name = "pirate ship (Space IRS)"
 
 /datum/map_template/shuttle/pirate/geode

@@ -95,6 +95,12 @@
 	bulb_power = 0.8
 	fire_brightness = 2.5
 
+/obj/machinery/light/small/cyan
+	bulb_colour = COLOR_CYAN
+	no_low_power = TRUE
+	nightshift_allowed = FALSE
+	fire_colour = COLOR_DARK_CYAN
+
 /obj/machinery/light/small/blacklight
 	bulb_colour = "#A700FF"
 	nightshift_allowed = FALSE
@@ -174,6 +180,9 @@ MAPPING_DIRECTIONAL_HELPERS(/obj/machinery/light/small/red, 0)
 
 // ---- Red dim bulbs
 MAPPING_DIRECTIONAL_HELPERS(/obj/machinery/light/small/red/dim, 0)
+
+// ---- Cyan bulbs
+MAPPING_DIRECTIONAL_HELPERS(/obj/machinery/light/small/cyan, 0)
 
 // ---- Blacklight bulbs
 MAPPING_DIRECTIONAL_HELPERS(/obj/machinery/light/small/blacklight, 0)
