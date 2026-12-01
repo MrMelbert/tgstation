@@ -1,14 +1,4 @@
 //MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
-"aa" = (
-/obj/effect/spawner/structure/window/survival_pod,
-/obj/structure/cable{
-	dir = 1
-	},
-/obj/machinery/door/firedoor,
-/turf/open/floor/plating{
-	dir = 8
-	},
-/area/shuttle/pirate)
 "ab" = (
 /obj/effect/turf_decal/stripes/line{
 	dir = 8
@@ -18,35 +8,47 @@
 /turf/open/floor/engine,
 /area/shuttle/pirate)
 "ac" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/turf/open/floor/mineral/plastitanium/pod/dark{
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
 	dir = 1
 	},
-/area/shuttle/pirate)
-"ad" = (
-/obj/machinery/suit_storage_unit/standard_unit,
-/obj/effect/turf_decal/bot/right,
-/obj/machinery/light/small/cyan/directional/west,
 /turf/open/floor/mineral/plastitanium/pod/light,
 /area/shuttle/pirate)
-"ae" = (
+"ad" = (
 /obj/structure/cable{
 	dir = 1
 	},
-/obj/structure/chair/e_chair{
-	dir = 8
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
+	dir = 1
 	},
-/obj/effect/decal/cleanable/blood/old,
-/obj/machinery/light/small/cyan/directional/east,
 /turf/open/floor/mineral/plastitanium/pod/dark{
 	dir = 1
 	},
 /area/shuttle/pirate)
-"ag" = (
-/obj/machinery/power/shuttle_engine/heater{
-	dir = 8
+"ae" = (
+/obj/structure/table/reinforced,
+/obj/item/melee/baseball_bat/ablative{
+	name = "kneecap buster";
+	desc = "This bat is made of highly reflective, highly armored material, It seems to be made specifically for busting one's kneecap";
+	pixel_x = 2
 	},
-/obj/structure/window/reinforced/plasma/spawner/directional/east,
+/obj/item/lead_pipe{
+	pixel_y = 3;
+	pixel_x = -2
+	},
+/obj/item/knife/combat/survival{
+	pixel_x = -3;
+	pixel_y = 0
+	},
+/obj/effect/turf_decal/stripes/line{
+	dir = 1
+	},
+/turf/open/floor/mineral/titanium,
+/area/shuttle/pirate)
+"af" = (
+/obj/machinery/shuttle_scrambler,
+/turf/open/floor/mineral/plastitanium/pod/light,
+/area/shuttle/pirate)
+"ag" = (
 /turf/open/floor/plating/airless{
 	dir = 8
 	},
@@ -65,32 +67,67 @@
 	},
 /turf/open/floor/mineral/plastitanium,
 /area/shuttle/pirate)
+"ai" = (
+/obj/structure/safe,
+/turf/open/floor/mineral/plastitanium/pod/light,
+/area/shuttle/pirate)
 "aj" = (
 /obj/machinery/porta_turret/syndicate/irs{
 	dir = 9
 	},
 /turf/closed/wall/mineral/plastitanium,
 /area/shuttle/pirate)
-"ak" = (
-/obj/machinery/suit_storage_unit/standard_unit,
-/obj/effect/turf_decal/bot/left,
-/obj/machinery/light/small/cyan/directional/east,
+"an" = (
+/obj/machinery/door/airlock/maintenance_hatch{
+	name = "Engine Bay"
+	},
+/obj/structure/cable{
+	dir = 1
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/turf/open/floor/mineral/plastitanium/pod/dark{
+	dir = 1
+	},
+/area/shuttle/pirate)
+"ao" = (
+/obj/structure/handrail{
+	dir = 1
+	},
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
+	dir = 4
+	},
+/obj/item/radio/intercom/directional/south,
 /turf/open/floor/mineral/plastitanium/pod/light,
 /area/shuttle/pirate)
-"am" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/effect/spawner/structure/window/survival_pod,
+"ap" = (
+/obj/effect/turf_decal/stripes/line,
+/obj/machinery/airalarm/directional/west,
+/obj/effect/mapping_helpers/airalarm/syndicate_access,
+/turf/open/floor/mineral/titanium/yellow,
+/area/shuttle/pirate)
+"aq" = (
 /obj/structure/cable{
 	dir = 1
 	},
 /obj/machinery/door/poddoor/shutters{
 	id = "pirate_newirs_bridge";
-	dir = 8;
+	dir = 4;
 	name = "Window Shutters"
 	},
 /turf/open/floor/plating,
 /area/shuttle/pirate)
-"an" = (
+"ar" = (
+/obj/machinery/power/shuttle_engine/heater{
+	dir = 8
+	},
+/obj/structure/window/reinforced/plasma/spawner/directional/east,
+/turf/open/floor/plating/airless{
+	dir = 8
+	},
+/area/shuttle/pirate)
+"as" = (
 /obj/structure/table/reinforced,
 /obj/machinery/button/door/directional/west{
 	id = "pirate_newirs_brig";
@@ -110,23 +147,57 @@
 	},
 /turf/open/floor/mineral/titanium,
 /area/shuttle/pirate)
-"ao" = (
-/obj/structure/handrail{
+"at" = (
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
+	dir = 2
+	},
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/shuttle/pirate)
+"au" = (
+/obj/effect/turf_decal/stripes/line{
+	dir = 10
+	},
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/shuttle/pirate)
+"av" = (
+/obj/machinery/piratepad,
+/obj/effect/turf_decal/box/red,
+/turf/open/floor/mineral/plastitanium/pod/dark{
 	dir = 1
 	},
+/area/shuttle/pirate)
+"aw" = (
+/obj/effect/turf_decal/stripes/corner,
+/obj/effect/turf_decal/siding/dark/corner,
+/turf/closed/wall/mineral/plastitanium,
+/area/shuttle/pirate)
+"ax" = (
+/obj/effect/spawner/structure/window/survival_pod,
+/turf/closed/wall/mineral/plastitanium,
+/area/shuttle/pirate)
+"ay" = (
+/obj/structure/cable{
+	dir = 1
+	},
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/shuttle/pirate)
+"az" = (
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
+	dir = 2
+	},
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/shuttle/pirate)
+"aA" = (
+/obj/structure/dresser,
+/obj/structure/mirror/directional/west,
+/obj/effect/turf_decal/siding/white{
 	dir = 4
 	},
-/obj/item/radio/intercom/directional/south,
-/turf/open/floor/mineral/plastitanium/pod/light,
-/area/shuttle/pirate)
-"ap" = (
-/obj/effect/turf_decal/stripes/line,
-/obj/machinery/airalarm/directional/west,
+/obj/machinery/airalarm/directional/south,
 /obj/effect/mapping_helpers/airalarm/syndicate_access,
-/turf/open/floor/mineral/titanium/yellow,
+/turf/open/floor/mineral/titanium/white,
 /area/shuttle/pirate)
-"aq" = (
+"aB" = (
 /obj/structure/chair/comfy/shuttle{
 	dir = 4
 	},
@@ -154,34 +225,64 @@
 	},
 /turf/open/floor/mineral/plastitanium,
 /area/shuttle/pirate)
-"ar" = (
-/obj/effect/turf_decal/stripes{
-	dir = 4
-	},
+"aC" = (
 /obj/effect/turf_decal/stripes/line{
-	dir = 8
+	dir = 6
 	},
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
-/obj/effect/mapping_helpers/airlock/cutaiwire,
-/obj/machinery/door/airlock/external/glass/ruin{
-	id_tag = "pirate_newirs_airlock"
-	},
-/obj/effect/mapping_helpers/airlock/cyclelink_helper_multi{
-	cycle_id = "pirate_newirs_airlock"
-	},
-/obj/effect/mapping_helpers/airlock/locked,
-/obj/machinery/atmos_shield_gen/active{
-	dir = 1
-	},
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/shuttle/pirate)
+"aD" = (
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/turf/open/floor/mineral/plastitanium,
+/area/shuttle/pirate)
+"aE" = (
+/obj/effect/turf_decal/bot,
+/obj/machinery/autolathe/hacked,
 /turf/open/floor/mineral/plastitanium/pod/light,
 /area/shuttle/pirate)
-"as" = (
+"aF" = (
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
+	dir = 4
+	},
+/obj/machinery/light/small/directional/north,
+/obj/structure/sign/warning/vacuum/external/directional/north,
+/turf/open/floor/mineral/plastitanium/pod/light,
+/area/shuttle/pirate)
+"aG" = (
+/obj/structure/guncase/wt550,
+/obj/effect/turf_decal/bot,
+/obj/item/gun/ballistic/automatic/wt550,
+/obj/machinery/light/small/cyan/directional/west,
+/turf/open/floor/mineral/plastitanium/pod/light,
+/area/shuttle/pirate)
+"aH" = (
 /obj/machinery/computer/shuttle/pirate{
 	dir = 8
 	},
 /turf/open/floor/mineral/plastitanium/pod/dark,
 /area/shuttle/pirate)
-"at" = (
+"aI" = (
+/obj/effect/turf_decal/stripes/line{
+	dir = 9
+	},
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/shuttle/pirate)
+"aJ" = (
+/obj/effect/turf_decal/stripes/line{
+	dir = 5
+	},
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/shuttle/pirate)
+"aK" = (
+/obj/structure/guncase/wt550,
+/obj/effect/turf_decal/bot,
+/obj/item/gun/ballistic/automatic/wt550,
+/obj/machinery/light/small/cyan/directional/east,
+/turf/open/floor/mineral/plastitanium/pod/light,
+/area/shuttle/pirate)
+"aL" = (
 /obj/effect/mob_spawn/ghost_role/human/pirate/irs/auditor{
 	dir = 4
 	},
@@ -192,100 +293,13 @@
 /obj/machinery/digital_clock/directional/west,
 /turf/open/floor/mineral/titanium/white,
 /area/shuttle/pirate)
-"av" = (
-/obj/machinery/piratepad,
-/obj/effect/turf_decal/box/red,
-/turf/open/floor/mineral/plastitanium/pod/dark{
-	dir = 1
-	},
-/area/shuttle/pirate)
-"aw" = (
-/obj/machinery/computer/camera_advanced/shuttle_docker/syndicate/pirate{
-	y_offset = 11;
-	x_offset = -4;
-	view_range = 10;
-	dir = 8
-	},
-/turf/open/floor/mineral/plastitanium/pod/dark,
-/area/shuttle/pirate)
-"ax" = (
-/obj/machinery/door/airlock/grunge{
-	name = "EVA"
-	},
-/obj/structure/cable{
-	dir = 1
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
-/obj/effect/mapping_helpers/airlock/cutaiwire,
-/obj/machinery/door/firedoor,
-/turf/open/floor/mineral/plastitanium,
-/area/shuttle/pirate)
-"ay" = (
-/obj/machinery/shuttle_scrambler,
+"aM" = (
+/obj/structure/guncase/wt550,
+/obj/effect/turf_decal/bot,
+/obj/item/gun/ballistic/automatic/wt550,
+/obj/item/radio/intercom/directional/north,
+/obj/structure/sign/poster/contraband/revolver/directional/west,
 /turf/open/floor/mineral/plastitanium/pod/light,
-/area/shuttle/pirate)
-"az" = (
-/obj/structure/cable{
-	dir = 1
-	},
-/obj/effect/turf_decal/stripes/line{
-	dir = 2
-	},
-/obj/effect/turf_decal/siding/dark{
-	dir = 2
-	},
-/turf/open/floor/mineral/plastitanium,
-/area/shuttle/pirate)
-"aA" = (
-/obj/structure/handrail{
-	dir = 1
-	},
-/obj/structure/cable{
-	dir = 1
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/effect/turf_decal/stripes/corner{
-	dir = 4
-	},
-/obj/effect/turf_decal/siding/dark/corner{
-	dir = 4
-	},
-/obj/machinery/firealarm/directional/south,
-/turf/open/floor/mineral/plastitanium,
-/area/shuttle/pirate)
-"aB" = (
-/obj/machinery/computer/crew/syndie{
-	dir = 8
-	},
-/turf/open/floor/mineral/plastitanium/pod/dark,
-/area/shuttle/pirate)
-"aD" = (
-/obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/turf/open/floor/mineral/plastitanium,
-/area/shuttle/pirate)
-"aF" = (
-/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
-	dir = 4
-	},
-/obj/machinery/light/small/directional/north,
-/obj/structure/sign/warning/vacuum/external/directional/north,
-/turf/open/floor/mineral/plastitanium/pod/light,
-/area/shuttle/pirate)
-"aH" = (
-/turf/template_noop,
-/area/template_noop)
-"aL" = (
-/obj/machinery/vending/clothing,
-/obj/effect/turf_decal/siding/white{
-	dir = 4
-	},
-/obj/machinery/newscaster/directional/west,
-/turf/open/floor/mineral/titanium/white,
 /area/shuttle/pirate)
 "aN" = (
 /obj/machinery/computer/piratepad_control{
@@ -311,20 +325,17 @@
 /turf/open/floor/mineral/titanium/blue,
 /area/shuttle/pirate)
 "aQ" = (
-/obj/machinery/door/airlock/grunge{
-	name = "Armory"
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
+	dir = 1
 	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
-/obj/effect/mapping_helpers/airlock/cutaiwire,
-/obj/machinery/door/firedoor,
-/obj/effect/turf_decal/stripes/line{
-	dir = 2
+/obj/item/radio/intercom/directional/south,
+/turf/open/floor/mineral/titanium,
+/area/shuttle/pirate)
+"aR" = (
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
+	dir = 8
 	},
-/obj/effect/turf_decal/siding/dark{
-	dir = 2
-	},
-/turf/open/floor/mineral/plastitanium,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/shuttle/pirate)
 "aS" = (
 /obj/machinery/porta_turret/syndicate/irs{
@@ -332,37 +343,21 @@
 	},
 /turf/closed/wall/mineral/plastitanium/nodiagonal,
 /area/shuttle/pirate)
-"aT" = (
-/obj/machinery/computer/monitor{
-	dir = 1
-	},
-/obj/machinery/turretid{
-	lethal = 1;
-	pixel_y = -24;
-	req_access = list("syndicate")
-	},
-/obj/machinery/airalarm/directional/west,
-/obj/effect/mapping_helpers/airalarm/syndicate_access,
-/obj/machinery/light/small/dim/directional/west,
-/turf/open/floor/mineral/plastitanium/pod/dark,
-/area/shuttle/pirate)
-"aU" = (
-/obj/effect/spawner/structure/window/survival_pod,
-/obj/structure/cable{
-	dir = 1
-	},
-/obj/machinery/door/poddoor/shutters{
-	id = "pirate_newirs_bridge";
-	dir = 4;
-	name = "Window Shutters"
-	},
-/turf/open/floor/plating,
-/area/shuttle/pirate)
 "aV" = (
-/obj/machinery/power/shuttle_engine/large{
+/obj/machinery/computer/camera_advanced/shuttle_docker/syndicate/pirate{
+	y_offset = 11;
+	x_offset = -4;
+	view_range = 10;
 	dir = 8
 	},
-/turf/template_noop,
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/shuttle/pirate)
+"aW" = (
+/obj/structure/guncase/wt550,
+/obj/effect/turf_decal/bot,
+/obj/item/gun/ballistic/automatic/wt550,
+/obj/machinery/firealarm/directional/north,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/shuttle/pirate)
 "aX" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -372,12 +367,24 @@
 	},
 /turf/open/floor/mineral/titanium/yellow,
 /area/shuttle/pirate)
-"aZ" = (
-/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
+"aY" = (
+/obj/structure/cable{
 	dir = 1
 	},
-/obj/item/radio/intercom/directional/south,
-/turf/open/floor/mineral/titanium,
+/obj/machinery/door/poddoor/shutters{
+	id = "pirate_newirs_brig";
+	dir = 8;
+	name = "Brig Shutters"
+	},
+/turf/open/floor/plating{
+	dir = 8
+	},
+/area/shuttle/pirate)
+"aZ" = (
+/obj/machinery/power/shuttle_engine/large{
+	dir = 8
+	},
+/turf/template_noop,
 /area/shuttle/pirate)
 "ba" = (
 /obj/structure/cable{
@@ -406,24 +413,7 @@
 /obj/effect/mapping_helpers/apc/syndicate_access,
 /turf/open/floor/mineral/titanium/yellow,
 /area/shuttle/pirate)
-"bd" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/effect/turf_decal/stripes/line{
-	dir = 4
-	},
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
-/obj/effect/mapping_helpers/airlock/cutaiwire,
-/obj/structure/cable{
-	dir = 1
-	},
-/obj/machinery/door/airlock/hatch{
-	name = "Bathroom";
-	id_tag = "pirate_newirs_bathroom"
-	},
-/turf/open/floor/mineral/titanium/blue,
-/area/shuttle/pirate)
-"bf" = (
+"bc" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/effect/turf_decal/stripes/line{
@@ -433,6 +423,46 @@
 	dir = 2
 	},
 /turf/open/floor/mineral/plastitanium,
+/area/shuttle/pirate)
+"bd" = (
+/obj/structure/cable{
+	dir = 1
+	},
+/obj/machinery/door/poddoor/shutters{
+	id = "pirate_newirs_bridge";
+	dir = 2;
+	name = "Window Shutters"
+	},
+/turf/open/floor/plating,
+/area/shuttle/pirate)
+"be" = (
+/obj/structure/cable{
+	dir = 1
+	},
+/obj/effect/turf_decal/stripes/line{
+	dir = 2
+	},
+/obj/effect/turf_decal/siding/dark{
+	dir = 2
+	},
+/turf/open/floor/mineral/plastitanium,
+/area/shuttle/pirate)
+"bf" = (
+/turf/template_noop,
+/area/template_noop)
+"bg" = (
+/obj/docking_port/mobile/pirate{
+	launch_status = 0;
+	movement_force = list("KNOCKDOWN"=0,"THROW"=0);
+	name = "Pirate Ship";
+	port_direction = 1;
+	dir = 8;
+	preferred_direction = 4
+	},
+/turf/closed/wall/mineral/plastitanium,
+/area/shuttle/pirate)
+"bh" = (
+/turf/template_noop,
 /area/shuttle/pirate)
 "bi" = (
 /obj/structure/cable{
@@ -478,45 +508,183 @@
 	},
 /turf/open/floor/mineral/titanium/blue,
 /area/shuttle/pirate)
-"bm" = (
+"bl" = (
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/shuttle/pirate)
+"bn" = (
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/effect/turf_decal/stripes/line{
+	dir = 4
+	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/obj/effect/mapping_helpers/airlock/cutaiwire,
+/obj/structure/cable{
+	dir = 1
+	},
+/obj/machinery/door/airlock/hatch{
+	name = "Bathroom";
+	id_tag = "pirate_newirs_bathroom"
+	},
+/turf/open/floor/mineral/titanium/blue,
+/area/shuttle/pirate)
+"bo" = (
+/obj/machinery/door/airlock/grunge{
+	name = "Brig"
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/obj/effect/mapping_helpers/airlock/cutaiwire,
+/obj/effect/turf_decal/stripes/line{
+	dir = 2
+	},
+/turf/open/floor/mineral/titanium,
+/area/shuttle/pirate)
+"bq" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/structure/cable,
+/obj/effect/turf_decal/stripes/line,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/obj/effect/mapping_helpers/airlock/cutaiwire,
+/obj/machinery/door/firedoor,
+/obj/effect/turf_decal/siding/dark{
+	dir = 2
+	},
+/obj/machinery/door/airlock/hatch{
+	name = "Engineering Bay"
+	},
 /turf/open/floor/mineral/plastitanium,
 /area/shuttle/pirate)
-"cd" = (
-/obj/machinery/loot_locator,
-/obj/structure/sign/poster/contraband/cc64k_ad/directional/west,
+"br" = (
+/obj/effect/turf_decal/bot,
+/obj/item/knife/combat{
+	pixel_x = 4
+	},
+/obj/item/knife/combat{
+	pixel_x = -1
+	},
+/obj/structure/closet/crate/secure/weapon{
+	req_access = list("syndicate")
+	},
+/obj/item/storage/toolbox/ammobox/wt550m9ap,
+/obj/item/storage/toolbox/ammobox/wt550m9,
+/obj/item/knife/combat{
+	pixel_x = 4
+	},
+/obj/item/knife/combat{
+	pixel_x = -1
+	},
+/turf/open/floor/mineral/plastitanium/pod/light,
+/area/shuttle/pirate)
+"bs" = (
+/obj/machinery/computer/records/medical/syndie{
+	dir = 8
+	},
+/obj/structure/cable{
+	dir = 1
+	},
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/shuttle/pirate)
+"bt" = (
+/obj/machinery/computer/crew/syndie{
+	dir = 8
+	},
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/shuttle/pirate)
+"bu" = (
+/obj/machinery/computer/camera_advanced/syndie{
+	dir = 2
+	},
+/obj/machinery/firealarm/directional/west,
+/obj/machinery/digital_clock/directional/north,
+/obj/machinery/light/small/dim/directional/west,
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/shuttle/pirate)
+"bv" = (
+/obj/effect/spawner/structure/window/survival_pod,
+/turf/closed/wall/mineral/plastitanium/nodiagonal,
+/area/shuttle/pirate)
+"bw" = (
+/obj/structure/cable{
+	dir = 1
+	},
 /turf/open/floor/mineral/plastitanium/pod/dark{
 	dir = 1
 	},
 /area/shuttle/pirate)
-"df" = (
-/obj/structure/guncase/wt550,
-/obj/effect/turf_decal/bot,
-/obj/item/gun/ballistic/automatic/wt550,
-/obj/machinery/firealarm/directional/north,
-/turf/open/floor/mineral/plastitanium/pod/light,
-/area/shuttle/pirate)
-"dt" = (
-/obj/machinery/suit_storage_unit/standard_unit,
-/obj/effect/turf_decal/bot/left,
-/obj/machinery/digital_clock/directional/north,
-/turf/open/floor/mineral/plastitanium/pod/light,
-/area/shuttle/pirate)
-"dA" = (
-/obj/structure/table/optable,
-/obj/machinery/vitals_reader/advanced/directional/north,
-/obj/item/clothing/mask/breath/muzzle{
-	pixel_x = 3;
-	pixel_y = 4
+"bx" = (
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/turf/open/floor/mineral/plastitanium/pod/dark{
+	dir = 1
 	},
-/obj/item/tank/internals/anesthetic,
-/obj/effect/turf_decal/bot_white/right,
-/turf/open/floor/mineral/titanium/blue,
 /area/shuttle/pirate)
-"dB" = (
+"by" = (
+/obj/structure/cable{
+	dir = 1
+	},
+/obj/structure/chair/e_chair{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/blood/old,
+/obj/machinery/light/small/cyan/directional/east,
+/turf/open/floor/mineral/plastitanium/pod/dark{
+	dir = 1
+	},
+/area/shuttle/pirate)
+"bz" = (
+/obj/structure/cable{
+	dir = 1
+	},
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
+	dir = 1
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/effect/decal/cleanable/blood/old,
+/turf/open/floor/mineral/plastitanium/pod/dark{
+	dir = 1
+	},
+/area/shuttle/pirate)
+"bA" = (
 /obj/effect/spawner/structure/window/survival_pod,
+/obj/effect/mob_spawn/ghost_role/human/pirate/irs{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/white{
+	dir = 8
+	},
+/obj/machinery/light/small/directional/east,
+/turf/open/floor/mineral/titanium/white,
+/area/shuttle/pirate)
+"bB" = (
+/obj/effect/spawner/structure/window/survival_pod,
+/obj/machinery/computer/monitor{
+	dir = 1
+	},
+/obj/machinery/turretid{
+	lethal = 1;
+	pixel_y = -24;
+	req_access = list("syndicate")
+	},
+/obj/machinery/airalarm/directional/west,
+/obj/effect/mapping_helpers/airalarm/syndicate_access,
+/obj/machinery/light/small/dim/directional/west,
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/shuttle/pirate)
+"bC" = (
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/structure/cable{
+	dir = 1
+	},
+/obj/machinery/door/poddoor/shutters{
+	id = "pirate_newirs_bridge";
+	dir = 8;
+	name = "Window Shutters"
+	},
+/turf/open/floor/plating,
+/area/shuttle/pirate)
+"bD" = (
 /obj/structure/cable{
 	dir = 1
 	},
@@ -529,17 +697,248 @@
 	dir = 8
 	},
 /area/shuttle/pirate)
-"dF" = (
-/turf/open/floor/mineral/plastitanium/pod/dark,
+"bE" = (
+/obj/machinery/vending/clothing,
+/obj/effect/turf_decal/siding/white{
+	dir = 4
+	},
+/obj/machinery/newscaster/directional/west,
+/turf/open/floor/mineral/titanium/white,
 /area/shuttle/pirate)
-"er" = (
-/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
+"bF" = (
+/obj/structure/handrail{
+	dir = 1
+	},
+/obj/structure/cable{
 	dir = 1
 	},
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/turf/open/floor/mineral/titanium,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/effect/turf_decal/stripes/corner{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/dark/corner{
+	dir = 4
+	},
+/obj/machinery/firealarm/directional/south,
+/turf/open/floor/mineral/plastitanium,
 /area/shuttle/pirate)
-"eC" = (
+"bG" = (
+/obj/machinery/suit_storage_unit/standard_unit,
+/obj/effect/turf_decal/bot/right,
+/obj/machinery/light/small/cyan/directional/west,
+/turf/open/floor/mineral/plastitanium/pod/light,
+/area/shuttle/pirate)
+"bH" = (
+/obj/machinery/suit_storage_unit/standard_unit,
+/obj/effect/turf_decal/bot/left,
+/obj/machinery/light/small/cyan/directional/east,
+/turf/open/floor/mineral/plastitanium/pod/light,
+/area/shuttle/pirate)
+"bI" = (
+/obj/machinery/suit_storage_unit/standard_unit,
+/obj/effect/turf_decal/bot/right,
+/obj/item/radio/intercom/directional/north,
+/turf/open/floor/mineral/plastitanium/pod/light,
+/area/shuttle/pirate)
+"bJ" = (
+/obj/machinery/suit_storage_unit/standard_unit,
+/obj/effect/turf_decal/bot/left,
+/obj/machinery/digital_clock/directional/north,
+/turf/open/floor/mineral/plastitanium/pod/light,
+/area/shuttle/pirate)
+"bK" = (
+/obj/machinery/door/airlock/grunge{
+	name = "Armory"
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/obj/effect/mapping_helpers/airlock/cutaiwire,
+/obj/machinery/door/firedoor,
+/obj/effect/turf_decal/stripes/line{
+	dir = 2
+	},
+/obj/effect/turf_decal/siding/dark{
+	dir = 2
+	},
+/turf/open/floor/mineral/plastitanium,
+/area/shuttle/pirate)
+"bL" = (
+/obj/machinery/door/airlock/grunge{
+	name = "Armory"
+	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/obj/effect/mapping_helpers/airlock/cutaiwire,
+/obj/machinery/door/firedoor,
+/obj/effect/turf_decal/stripes/line{
+	dir = 2
+	},
+/obj/effect/turf_decal/siding/dark{
+	dir = 2
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/turf/open/floor/mineral/plastitanium,
+/area/shuttle/pirate)
+"bM" = (
+/obj/machinery/door/airlock/grunge{
+	name = "Cryogenics"
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/obj/effect/mapping_helpers/airlock/cutaiwire,
+/obj/machinery/door/firedoor,
+/obj/effect/turf_decal/stripes/line{
+	dir = 2
+	},
+/obj/effect/turf_decal/siding/dark{
+	dir = 2
+	},
+/turf/open/floor/mineral/plastitanium,
+/area/shuttle/pirate)
+"bN" = (
+/obj/effect/turf_decal/stripes{
+	dir = 4
+	},
+/obj/effect/turf_decal/stripes/line{
+	dir = 8
+	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/obj/effect/mapping_helpers/airlock/cutaiwire,
+/obj/machinery/door/airlock/external/glass/ruin{
+	id_tag = "pirate_newirs_airlock"
+	},
+/obj/effect/mapping_helpers/airlock/cyclelink_helper_multi{
+	cycle_id = "pirate_newirs_airlock"
+	},
+/obj/effect/mapping_helpers/airlock/locked,
+/obj/machinery/atmos_shield_gen/active{
+	dir = 1
+	},
+/turf/open/floor/mineral/plastitanium/pod/light,
+/area/shuttle/pirate)
+"bO" = (
+/obj/machinery/door/airlock/external/glass/ruin{
+	id_tag = "pirate_newirs_airlock";
+	name = "Airlock"
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/effect/turf_decal/stripes{
+	dir = 4
+	},
+/obj/effect/turf_decal/stripes/line{
+	dir = 8
+	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/obj/effect/mapping_helpers/airlock/cutaiwire,
+/obj/effect/mapping_helpers/airlock/cyclelink_helper_multi{
+	cycle_id = "pirate_newirs_airlock"
+	},
+/obj/machinery/button/door/directional/south{
+	id = "pirate_newirs_airlock";
+	name = "Airlock Bolt Control";
+	normaldoorcontrol = 1;
+	specialfunctions = 4;
+	req_access = list("syndicate")
+	},
+/obj/effect/mapping_helpers/airlock/locked,
+/turf/open/floor/mineral/plastitanium/pod/light,
+/area/shuttle/pirate)
+"bP" = (
+/obj/machinery/door/airlock/grunge{
+	name = "EVA"
+	},
+/obj/structure/cable{
+	dir = 1
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/obj/effect/mapping_helpers/airlock/cutaiwire,
+/obj/machinery/door/firedoor,
+/turf/open/floor/mineral/plastitanium,
+/area/shuttle/pirate)
+"bQ" = (
+/obj/machinery/door/airlock/grunge{
+	name = "Cockpit";
+	id_tag = "pirate_newirs_cockpit"
+	},
+/obj/structure/cable{
+	dir = 1
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/obj/effect/mapping_helpers/airlock/cutaiwire,
+/obj/machinery/door/firedoor,
+/turf/open/floor/mineral/plastitanium,
+/area/shuttle/pirate)
+"bR" = (
+/obj/effect/turf_decal/stripes{
+	dir = 4
+	},
+/obj/effect/turf_decal/stripes/line{
+	dir = 8
+	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/obj/effect/mapping_helpers/airlock/cutaiwire,
+/obj/machinery/door/airlock/external/glass/ruin{
+	id_tag = "pirate_newirs_airlock"
+	},
+/obj/effect/mapping_helpers/airlock/cyclelink_helper_multi{
+	cycle_id = "pirate_newirs_airlock"
+	},
+/obj/effect/mapping_helpers/airlock/locked,
+/obj/machinery/atmos_shield_gen/active,
+/turf/open/floor/mineral/plastitanium/pod/light,
+/area/shuttle/pirate)
+"bS" = (
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/effect/turf_decal/stripes{
+	dir = 4
+	},
+/obj/effect/turf_decal/stripes/line{
+	dir = 8
+	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/obj/effect/mapping_helpers/airlock/cutaiwire,
+/obj/machinery/door/airlock/external/glass/ruin{
+	id_tag = "pirate_newirs_airlock"
+	},
+/obj/effect/mapping_helpers/airlock/cyclelink_helper_multi{
+	cycle_id = "pirate_newirs_airlock"
+	},
+/obj/effect/mapping_helpers/airlock/locked,
+/turf/open/floor/mineral/plastitanium/pod/light,
+/area/shuttle/pirate)
+"bT" = (
+/obj/machinery/door/airlock/grunge{
+	name = "Medical Bay"
+	},
+/obj/structure/cable{
+	dir = 1
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/obj/effect/mapping_helpers/airlock/cutaiwire,
+/obj/machinery/door/firedoor,
+/turf/open/floor/mineral/titanium/blue,
+/area/shuttle/pirate)
+"bU" = (
+/obj/machinery/door/airlock/grunge{
+	name = "Medical Storage"
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/obj/effect/mapping_helpers/airlock/cutaiwire,
+/obj/effect/turf_decal/siding/blue{
+	dir = 8
+	},
+/turf/open/floor/mineral/plastitanium/pod/light,
+/area/shuttle/pirate)
+"bV" = (
 /obj/machinery/door/airlock/maintenance_hatch{
 	name = "Engine Bay"
 	},
@@ -554,16 +953,154 @@
 	dir = 1
 	},
 /area/shuttle/pirate)
-"fq" = (
-/obj/docking_port/mobile/pirate{
-	launch_status = 0;
-	movement_force = list("KNOCKDOWN"=0,"THROW"=0);
-	name = "Pirate Ship";
-	port_direction = 1;
-	dir = 8;
-	preferred_direction = 4
+"bW" = (
+/obj/effect/spawner/structure/window/survival_pod,
+/obj/effect/turf_decal/stripes/corner{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/dark/corner{
+	dir = 8
 	},
 /turf/closed/wall/mineral/plastitanium,
+/area/shuttle/pirate)
+"bX" = (
+/obj/structure/cable{
+	dir = 1
+	},
+/obj/machinery/door/firedoor,
+/turf/open/floor/plating{
+	dir = 8
+	},
+/area/shuttle/pirate)
+"bY" = (
+/obj/structure/cable{
+	dir = 1
+	},
+/obj/machinery/door/firedoor,
+/turf/open/floor/plating,
+/area/shuttle/pirate)
+"bZ" = (
+/obj/effect/spawner/structure/window/survival_pod,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/structure/cable,
+/turf/open/floor/mineral/plastitanium,
+/area/shuttle/pirate)
+"ca" = (
+/obj/effect/spawner/structure/window/survival_pod,
+/obj/structure/cable{
+	dir = 1
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/turf/open/floor/mineral/plastitanium,
+/area/shuttle/pirate)
+"cb" = (
+/obj/effect/spawner/structure/window/survival_pod,
+/obj/effect/turf_decal/stripes/line{
+	dir = 9
+	},
+/obj/effect/turf_decal/siding/dark{
+	dir = 9
+	},
+/turf/open/floor/mineral/plastitanium,
+/area/shuttle/pirate)
+"cc" = (
+/obj/effect/spawner/structure/window/survival_pod,
+/obj/structure/chair/comfy/shuttle{
+	dir = 4
+	},
+/obj/effect/turf_decal/stripes/line{
+	dir = 5
+	},
+/obj/effect/turf_decal/siding/dark{
+	dir = 5
+	},
+/turf/open/floor/mineral/plastitanium,
+/area/shuttle/pirate)
+"cd" = (
+/obj/machinery/loot_locator,
+/obj/structure/sign/poster/contraband/cc64k_ad/directional/west,
+/turf/open/floor/mineral/plastitanium/pod/dark{
+	dir = 1
+	},
+/area/shuttle/pirate)
+"ce" = (
+/turf/open/floor/plating{
+	dir = 8
+	},
+/area/shuttle/pirate)
+"cf" = (
+/obj/effect/spawner/structure/window/survival_pod,
+/obj/structure/cable{
+	dir = 1
+	},
+/obj/structure/tank_dispenser/oxygen,
+/obj/effect/turf_decal/bot,
+/turf/open/floor/mineral/plastitanium/pod/dark,
+/area/shuttle/pirate)
+"cg" = (
+/obj/effect/spawner/structure/window/survival_pod,
+/turf/template_noop,
+/area/template_noop)
+"ch" = (
+/obj/effect/spawner/structure/window/survival_pod,
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/effect/turf_decal/siding/blue{
+	dir = 4
+	},
+/turf/open/floor/mineral/plastitanium/pod/light,
+/area/shuttle/pirate)
+"ci" = (
+/obj/structure/cable{
+	dir = 1
+	},
+/obj/machinery/door/poddoor/shutters{
+	id = "pirate_newirs_bridge";
+	dir = 1;
+	name = "Window Shutters"
+	},
+/turf/open/floor/plating,
+/area/shuttle/pirate)
+"cj" = (
+/obj/structure/cable{
+	dir = 1
+	},
+/obj/machinery/door/poddoor/shutters{
+	id = "pirate_newirs_bridge";
+	dir = 4;
+	name = "Window Shutters"
+	},
+/turf/open/floor/plating{
+	dir = 1
+	},
+/area/shuttle/pirate)
+"ck" = (
+/obj/effect/spawner/structure/window/survival_pod{
+	dir = 1
+	},
+/turf/template_noop,
+/area/template_noop)
+"dA" = (
+/obj/structure/table/optable,
+/obj/machinery/vitals_reader/advanced/directional/north,
+/obj/item/clothing/mask/breath/muzzle{
+	pixel_x = 3;
+	pixel_y = 4
+	},
+/obj/item/tank/internals/anesthetic,
+/obj/effect/turf_decal/bot_white/right,
+/turf/open/floor/mineral/titanium/blue,
+/area/shuttle/pirate)
+"er" = (
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
+	dir = 1
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/turf/open/floor/mineral/titanium,
 /area/shuttle/pirate)
 "fJ" = (
 /obj/machinery/computer/operating{
@@ -605,22 +1142,6 @@
 	dir = 8
 	},
 /turf/open/floor/mineral/plastitanium/pod/light,
-/area/shuttle/pirate)
-"gY" = (
-/obj/effect/spawner/structure/window/survival_pod{
-	dir = 1
-	},
-/obj/structure/cable{
-	dir = 1
-	},
-/obj/machinery/door/poddoor/shutters{
-	id = "pirate_newirs_bridge";
-	dir = 4;
-	name = "Window Shutters"
-	},
-/turf/open/floor/plating{
-	dir = 1
-	},
 /area/shuttle/pirate)
 "hf" = (
 /obj/effect/turf_decal/stripes/line{
@@ -705,32 +1226,6 @@
 	dir = 1
 	},
 /area/shuttle/pirate)
-"kN" = (
-/obj/machinery/door/airlock/grunge{
-	name = "Cockpit";
-	id_tag = "pirate_newirs_cockpit"
-	},
-/obj/structure/cable{
-	dir = 1
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
-/obj/effect/mapping_helpers/airlock/cutaiwire,
-/obj/machinery/door/firedoor,
-/turf/open/floor/mineral/plastitanium,
-/area/shuttle/pirate)
-"lg" = (
-/obj/structure/cable{
-	dir = 1
-	},
-/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
-	dir = 1
-	},
-/turf/open/floor/mineral/plastitanium/pod/dark{
-	dir = 1
-	},
-/area/shuttle/pirate)
 "lr" = (
 /obj/effect/turf_decal/siding/blue{
 	dir = 8
@@ -748,27 +1243,6 @@
 	dir = 1
 	},
 /turf/open/floor/mineral/plastitanium,
-/area/shuttle/pirate)
-"ol" = (
-/obj/effect/turf_decal/bot,
-/obj/item/knife/combat{
-	pixel_x = 4
-	},
-/obj/item/knife/combat{
-	pixel_x = -1
-	},
-/obj/structure/closet/crate/secure/weapon{
-	req_access = list("syndicate")
-	},
-/obj/item/storage/toolbox/ammobox/wt550m9ap,
-/obj/item/storage/toolbox/ammobox/wt550m9,
-/obj/item/knife/combat{
-	pixel_x = 4
-	},
-/obj/item/knife/combat{
-	pixel_x = -1
-	},
-/turf/open/floor/mineral/plastitanium/pod/light,
 /area/shuttle/pirate)
 "pi" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -789,64 +1263,6 @@
 /obj/structure/table/reinforced/rglass,
 /turf/open/floor/mineral/titanium/blue,
 /area/shuttle/pirate)
-"pp" = (
-/obj/effect/turf_decal/stripes{
-	dir = 4
-	},
-/obj/effect/turf_decal/stripes/line{
-	dir = 8
-	},
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
-/obj/effect/mapping_helpers/airlock/cutaiwire,
-/obj/machinery/door/airlock/external/glass/ruin{
-	id_tag = "pirate_newirs_airlock"
-	},
-/obj/effect/mapping_helpers/airlock/cyclelink_helper_multi{
-	cycle_id = "pirate_newirs_airlock"
-	},
-/obj/effect/mapping_helpers/airlock/locked,
-/obj/machinery/atmos_shield_gen/active,
-/turf/open/floor/mineral/plastitanium/pod/light,
-/area/shuttle/pirate)
-"pL" = (
-/obj/structure/cable{
-	dir = 1
-	},
-/turf/open/floor/mineral/plastitanium/pod/dark,
-/area/shuttle/pirate)
-"qe" = (
-/obj/effect/spawner/structure/window/survival_pod,
-/obj/structure/cable{
-	dir = 1
-	},
-/obj/machinery/door/poddoor/shutters{
-	id = "pirate_newirs_brig";
-	dir = 8;
-	name = "Brig Shutters"
-	},
-/turf/open/floor/plating{
-	dir = 8
-	},
-/area/shuttle/pirate)
-"qK" = (
-/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
-	dir = 2
-	},
-/turf/open/floor/mineral/plastitanium/pod/dark,
-/area/shuttle/pirate)
-"qT" = (
-/obj/structure/cable{
-	dir = 1
-	},
-/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
-	dir = 1
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/effect/decal/cleanable/blood/old,
-/turf/open/floor/mineral/plastitanium/pod/dark{
-	dir = 1
-	},
-/area/shuttle/pirate)
 "qY" = (
 /obj/structure/cable{
 	dir = 1
@@ -856,12 +1272,6 @@
 	},
 /obj/effect/turf_decal/stripes/white/line,
 /turf/open/floor/mineral/plastitanium,
-/area/shuttle/pirate)
-"rk" = (
-/obj/effect/turf_decal/stripes/line{
-	dir = 6
-	},
-/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/shuttle/pirate)
 "sk" = (
 /obj/effect/turf_decal/bot{
@@ -891,16 +1301,6 @@
 	dir = 1
 	},
 /area/shuttle/pirate)
-"tm" = (
-/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
-	dir = 8
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/effect/turf_decal/siding/blue{
-	dir = 4
-	},
-/turf/open/floor/mineral/plastitanium/pod/light,
-/area/shuttle/pirate)
 "uW" = (
 /obj/effect/turf_decal/stripes/line{
 	dir = 8
@@ -908,34 +1308,6 @@
 /obj/structure/closet/emcloset,
 /obj/structure/sign/warning/directional/north,
 /turf/open/floor/engine,
-/area/shuttle/pirate)
-"vp" = (
-/obj/effect/turf_decal/stripes/corner{
-	dir = 8
-	},
-/obj/effect/turf_decal/siding/dark/corner{
-	dir = 8
-	},
-/turf/closed/wall/mineral/plastitanium,
-/area/shuttle/pirate)
-"vS" = (
-/obj/structure/guncase/wt550,
-/obj/effect/turf_decal/bot,
-/obj/item/gun/ballistic/automatic/wt550,
-/obj/machinery/light/small/cyan/directional/west,
-/turf/open/floor/mineral/plastitanium/pod/light,
-/area/shuttle/pirate)
-"wo" = (
-/obj/effect/spawner/structure/window/survival_pod,
-/obj/structure/cable{
-	dir = 1
-	},
-/obj/machinery/door/poddoor/shutters{
-	id = "pirate_newirs_bridge";
-	dir = 2;
-	name = "Window Shutters"
-	},
-/turf/open/floor/plating,
 /area/shuttle/pirate)
 "ww" = (
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
@@ -959,35 +1331,6 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /turf/open/floor/engine,
 /area/shuttle/pirate)
-"wS" = (
-/obj/machinery/door/airlock/grunge{
-	name = "Armory"
-	},
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
-/obj/effect/mapping_helpers/airlock/cutaiwire,
-/obj/machinery/door/firedoor,
-/obj/effect/turf_decal/stripes/line{
-	dir = 2
-	},
-/obj/effect/turf_decal/siding/dark{
-	dir = 2
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/turf/open/floor/mineral/plastitanium,
-/area/shuttle/pirate)
-"yl" = (
-/obj/structure/safe,
-/turf/open/floor/mineral/plastitanium/pod/light,
-/area/shuttle/pirate)
-"zr" = (
-/obj/machinery/computer/camera_advanced/syndie{
-	dir = 2
-	},
-/obj/machinery/firealarm/directional/west,
-/obj/machinery/digital_clock/directional/north,
-/obj/machinery/light/small/dim/directional/west,
-/turf/open/floor/mineral/plastitanium/pod/dark,
-/area/shuttle/pirate)
 "zM" = (
 /obj/structure/cable{
 	dir = 1
@@ -1004,14 +1347,6 @@
 /turf/open/floor/mineral/plastitanium/pod/dark{
 	dir = 1
 	},
-/area/shuttle/pirate)
-"BA" = (
-/obj/structure/cable{
-	dir = 1
-	},
-/obj/structure/tank_dispenser/oxygen,
-/obj/effect/turf_decal/bot,
-/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/shuttle/pirate)
 "BB" = (
 /obj/machinery/light/small/directional/south,
@@ -1030,55 +1365,6 @@
 	dir = 1
 	},
 /turf/open/floor/engine,
-/area/shuttle/pirate)
-"DZ" = (
-/turf/template_noop,
-/area/shuttle/pirate)
-"Ek" = (
-/obj/machinery/door/airlock/external/glass/ruin{
-	id_tag = "pirate_newirs_airlock";
-	name = "Airlock"
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/effect/turf_decal/stripes{
-	dir = 4
-	},
-/obj/effect/turf_decal/stripes/line{
-	dir = 8
-	},
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
-/obj/effect/mapping_helpers/airlock/cutaiwire,
-/obj/effect/mapping_helpers/airlock/cyclelink_helper_multi{
-	cycle_id = "pirate_newirs_airlock"
-	},
-/obj/machinery/button/door/directional/south{
-	id = "pirate_newirs_airlock";
-	name = "Airlock Bolt Control";
-	normaldoorcontrol = 1;
-	specialfunctions = 4;
-	req_access = list("syndicate")
-	},
-/obj/effect/mapping_helpers/airlock/locked,
-/turf/open/floor/mineral/plastitanium/pod/light,
-/area/shuttle/pirate)
-"Fa" = (
-/obj/effect/turf_decal/stripes/line{
-	dir = 9
-	},
-/turf/open/floor/mineral/plastitanium/pod/dark,
-/area/shuttle/pirate)
-"FQ" = (
-/obj/machinery/door/airlock/grunge{
-	name = "Brig"
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
-/obj/effect/mapping_helpers/airlock/cutaiwire,
-/obj/effect/turf_decal/stripes/line{
-	dir = 2
-	},
-/turf/open/floor/mineral/titanium,
 /area/shuttle/pirate)
 "Gc" = (
 /obj/effect/mob_spawn/ghost_role/human/pirate/irs{
@@ -1102,37 +1388,6 @@
 	},
 /turf/open/floor/engine,
 /area/shuttle/pirate)
-"Gu" = (
-/obj/machinery/door/airlock/grunge{
-	name = "Cryogenics"
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
-/obj/effect/mapping_helpers/airlock/cutaiwire,
-/obj/machinery/door/firedoor,
-/obj/effect/turf_decal/stripes/line{
-	dir = 2
-	},
-/obj/effect/turf_decal/siding/dark{
-	dir = 2
-	},
-/turf/open/floor/mineral/plastitanium,
-/area/shuttle/pirate)
-"GP" = (
-/obj/structure/guncase/wt550,
-/obj/effect/turf_decal/bot,
-/obj/item/gun/ballistic/automatic/wt550,
-/obj/item/radio/intercom/directional/north,
-/obj/structure/sign/poster/contraband/revolver/directional/west,
-/turf/open/floor/mineral/plastitanium/pod/light,
-/area/shuttle/pirate)
-"Hn" = (
-/obj/effect/spawner/structure/window/survival_pod,
-/turf/open/floor/plating{
-	dir = 8
-	},
-/area/shuttle/pirate)
 "HC" = (
 /obj/structure/closet/crate/freezer/blood,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -1152,35 +1407,6 @@
 	pixel_y = 5
 	},
 /turf/open/floor/mineral/titanium/blue,
-/area/shuttle/pirate)
-"IW" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/effect/turf_decal/stripes{
-	dir = 4
-	},
-/obj/effect/turf_decal/stripes/line{
-	dir = 8
-	},
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
-/obj/effect/mapping_helpers/airlock/cutaiwire,
-/obj/machinery/door/airlock/external/glass/ruin{
-	id_tag = "pirate_newirs_airlock"
-	},
-/obj/effect/mapping_helpers/airlock/cyclelink_helper_multi{
-	cycle_id = "pirate_newirs_airlock"
-	},
-/obj/effect/mapping_helpers/airlock/locked,
-/turf/open/floor/mineral/plastitanium/pod/light,
-/area/shuttle/pirate)
-"Jd" = (
-/obj/structure/dresser,
-/obj/structure/mirror/directional/west,
-/obj/effect/turf_decal/siding/white{
-	dir = 4
-	},
-/obj/machinery/airalarm/directional/south,
-/obj/effect/mapping_helpers/airalarm/syndicate_access,
-/turf/open/floor/mineral/titanium/white,
 /area/shuttle/pirate)
 "Jj" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -1230,16 +1456,6 @@
 	},
 /turf/open/floor/mineral/plastitanium,
 /area/shuttle/pirate)
-"Lo" = (
-/obj/effect/mob_spawn/ghost_role/human/pirate/irs{
-	dir = 8
-	},
-/obj/effect/turf_decal/siding/white{
-	dir = 8
-	},
-/obj/machinery/light/small/directional/east,
-/turf/open/floor/mineral/titanium/white,
-/area/shuttle/pirate)
 "Mc" = (
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
 	dir = 2
@@ -1247,12 +1463,6 @@
 /obj/effect/turf_decal/siding/blue{
 	dir = 8
 	},
-/turf/open/floor/mineral/plastitanium/pod/light,
-/area/shuttle/pirate)
-"Mn" = (
-/obj/machinery/suit_storage_unit/standard_unit,
-/obj/effect/turf_decal/bot/right,
-/obj/item/radio/intercom/directional/north,
 /turf/open/floor/mineral/plastitanium/pod/light,
 /area/shuttle/pirate)
 "MC" = (
@@ -1265,14 +1475,6 @@
 /obj/item/storage/toolbox/electrical,
 /turf/open/floor/engine,
 /area/shuttle/pirate)
-"Ne" = (
-/obj/structure/cable{
-	dir = 1
-	},
-/turf/open/floor/mineral/plastitanium/pod/dark{
-	dir = 1
-	},
-/area/shuttle/pirate)
 "Ni" = (
 /obj/structure/handrail{
 	dir = 1
@@ -1283,28 +1485,6 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/mineral/plastitanium,
-/area/shuttle/pirate)
-"NH" = (
-/obj/effect/spawner/structure/window/survival_pod,
-/obj/structure/cable{
-	dir = 1
-	},
-/obj/machinery/door/firedoor,
-/turf/open/floor/plating,
-/area/shuttle/pirate)
-"NL" = (
-/obj/machinery/door/airlock/maintenance_hatch{
-	name = "Engine Bay"
-	},
-/obj/structure/cable{
-	dir = 1
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
-/turf/open/floor/mineral/plastitanium/pod/dark{
-	dir = 1
-	},
 /area/shuttle/pirate)
 "OH" = (
 /obj/effect/turf_decal/stripes/line{
@@ -1317,11 +1497,6 @@
 	dir = 2
 	},
 /turf/open/floor/mineral/plastitanium,
-/area/shuttle/pirate)
-"OP" = (
-/obj/effect/turf_decal/stripes/corner,
-/obj/effect/turf_decal/siding/dark/corner,
-/turf/closed/wall/mineral/plastitanium,
 /area/shuttle/pirate)
 "OS" = (
 /obj/structure/table/reinforced/rglass,
@@ -1348,26 +1523,6 @@
 /obj/item/radio/intercom/directional/west,
 /turf/open/floor/mineral/plastitanium,
 /area/shuttle/pirate)
-"Qo" = (
-/obj/structure/table/reinforced,
-/obj/item/melee/baseball_bat/ablative{
-	name = "kneecap buster";
-	desc = "This bat is made of highly reflective, highly armored material, It seems to be made specifically for busting one's kneecap";
-	pixel_x = 2
-	},
-/obj/item/lead_pipe{
-	pixel_y = 3;
-	pixel_x = -2
-	},
-/obj/item/knife/combat/survival{
-	pixel_x = -3;
-	pixel_y = 0
-	},
-/obj/effect/turf_decal/stripes/line{
-	dir = 1
-	},
-/turf/open/floor/mineral/titanium,
-/area/shuttle/pirate)
 "QN" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -1375,15 +1530,6 @@
 	dir = 6
 	},
 /turf/open/floor/mineral/titanium/yellow,
-/area/shuttle/pirate)
-"Rb" = (
-/obj/machinery/computer/records/medical/syndie{
-	dir = 8
-	},
-/obj/structure/cable{
-	dir = 1
-	},
-/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/shuttle/pirate)
 "RA" = (
 /obj/structure/cable{
@@ -1413,19 +1559,6 @@
 /turf/open/floor/mineral/plastitanium/pod/dark{
 	dir = 1
 	},
-/area/shuttle/pirate)
-"Sv" = (
-/obj/structure/guncase/wt550,
-/obj/effect/turf_decal/bot,
-/obj/item/gun/ballistic/automatic/wt550,
-/obj/machinery/light/small/cyan/directional/east,
-/turf/open/floor/mineral/plastitanium/pod/light,
-/area/shuttle/pirate)
-"SL" = (
-/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
-	dir = 1
-	},
-/turf/open/floor/mineral/plastitanium/pod/light,
 /area/shuttle/pirate)
 "Ti" = (
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
@@ -1460,19 +1593,6 @@
 	},
 /turf/open/floor/engine,
 /area/shuttle/pirate)
-"Ul" = (
-/obj/machinery/door/airlock/grunge{
-	name = "Medical Storage"
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
-/obj/effect/mapping_helpers/airlock/cutaiwire,
-/obj/effect/turf_decal/siding/blue{
-	dir = 8
-	},
-/turf/open/floor/mineral/plastitanium/pod/light,
-/area/shuttle/pirate)
 "Uv" = (
 /obj/structure/cable{
 	dir = 1
@@ -1484,20 +1604,6 @@
 	dir = 8
 	},
 /turf/open/floor/engine,
-/area/shuttle/pirate)
-"UF" = (
-/obj/machinery/door/airlock/grunge{
-	name = "Medical Bay"
-	},
-/obj/structure/cable{
-	dir = 1
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
-/obj/effect/mapping_helpers/airlock/cutaiwire,
-/obj/machinery/door/firedoor,
-/turf/open/floor/mineral/titanium/blue,
 /area/shuttle/pirate)
 "UG" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -1525,89 +1631,11 @@
 	},
 /turf/open/floor/mineral/titanium/blue,
 /area/shuttle/pirate)
-"Vt" = (
-/obj/structure/chair/comfy/shuttle{
-	dir = 4
-	},
-/obj/effect/turf_decal/stripes/line{
-	dir = 5
-	},
-/obj/effect/turf_decal/siding/dark{
-	dir = 5
-	},
-/turf/open/floor/mineral/plastitanium,
-/area/shuttle/pirate)
-"Vx" = (
-/obj/effect/turf_decal/stripes/line{
-	dir = 9
-	},
-/obj/effect/turf_decal/siding/dark{
-	dir = 9
-	},
-/turf/open/floor/mineral/plastitanium,
-/area/shuttle/pirate)
-"VO" = (
-/obj/effect/spawner/structure/window/survival_pod,
-/obj/structure/cable{
-	dir = 1
-	},
-/obj/machinery/door/poddoor/shutters{
-	id = "pirate_newirs_bridge";
-	dir = 1;
-	name = "Window Shutters"
-	},
-/turf/open/floor/plating,
-/area/shuttle/pirate)
-"Wj" = (
-/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
-	dir = 2
-	},
-/turf/open/floor/mineral/plastitanium/pod/dark,
-/area/shuttle/pirate)
-"Wt" = (
-/obj/effect/turf_decal/stripes/line{
-	dir = 10
-	},
-/turf/open/floor/mineral/plastitanium/pod/dark,
-/area/shuttle/pirate)
-"Yf" = (
-/obj/effect/turf_decal/stripes/line{
-	dir = 5
-	},
-/turf/open/floor/mineral/plastitanium/pod/dark,
-/area/shuttle/pirate)
 "Yk" = (
 /obj/effect/turf_decal/stripes/red/line{
 	dir = 4
 	},
 /turf/open/floor/engine/hull,
-/area/shuttle/pirate)
-"Yu" = (
-/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
-	dir = 8
-	},
-/turf/open/floor/mineral/plastitanium/pod/light,
-/area/shuttle/pirate)
-"YD" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/structure/cable,
-/obj/effect/turf_decal/stripes/line,
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
-/obj/effect/mapping_helpers/airlock/cutaiwire,
-/obj/machinery/door/firedoor,
-/obj/effect/turf_decal/siding/dark{
-	dir = 2
-	},
-/obj/machinery/door/airlock/hatch{
-	name = "Engineering Bay"
-	},
-/turf/open/floor/mineral/plastitanium,
-/area/shuttle/pirate)
-"YP" = (
-/obj/effect/turf_decal/bot,
-/obj/machinery/autolathe/hacked,
-/turf/open/floor/mineral/plastitanium/pod/light,
 /area/shuttle/pirate)
 "Zf" = (
 /turf/closed/wall/mineral/plastitanium/nodiagonal,
@@ -1630,11 +1658,6 @@
 	},
 /turf/open/floor/engine/hull,
 /area/shuttle/pirate)
-"ZQ" = (
-/turf/open/floor/plating/airless{
-	dir = 8
-	},
-/area/shuttle/pirate)
 "ZX" = (
 /obj/effect/turf_decal/stripes/line{
 	dir = 1
@@ -1650,141 +1673,53 @@
 /area/shuttle/pirate)
 
 (1,1,1) = {"
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-"}
-(2,1,1) = {"
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-"}
-(3,1,1) = {"
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-"}
-(4,1,1) = {"
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
+bf
+bf
+bf
+bf
+bf
+bf
+bf
 aj
 Yk
 Yk
-fq
+bg
 ZP
 aj
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
+bf
+bf
+bf
+bf
+bf
+bf
+bf
 "}
-(5,1,1) = {"
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
+(2,1,1) = {"
+bf
+bf
+bf
+bf
+bf
+bf
 IB
 IB
-pp
-ar
+bR
+bN
 IB
-am
+bC
 Zf
 IB
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
+bf
+bf
+bf
+bf
+bf
+bf
 "}
-(6,1,1) = {"
-aH
-aH
-aH
-DZ
-aV
+(3,1,1) = {"
+bf
+bh
+aZ
 IB
 IB
 IB
@@ -1799,71 +1734,59 @@ IB
 IB
 IB
 IB
-DZ
-aV
-aH
-aH
-aH
+bh
+aZ
+bf
 "}
-(7,1,1) = {"
-aH
-aH
+(4,1,1) = {"
 aS
-ZQ
-ZQ
+ag
+ag
 IB
 cd
 aN
 av
 IB
-IW
-Ek
+bS
+bO
 IB
-bd
+bn
 IB
 IB
 ap
 Kd
 IB
-ZQ
-ZQ
+ag
+ag
 aS
-aH
-aH
 "}
-(8,1,1) = {"
-aH
-aH
+(5,1,1) = {"
 IB
-ag
-ag
+ar
+ar
 IB
 Jy
 Ld
 UG
 Zz
 bj
-bm
-YD
+bZ
+bq
 ba
 bb
 aX
 QN
 sk
 IB
-ag
-ag
+ar
+ar
 IB
-aH
-aH
 "}
-(9,1,1) = {"
-aH
-aH
+(6,1,1) = {"
 IB
 uW
 gF
-eC
+bV
 RA
 lA
 jj
@@ -1876,16 +1799,12 @@ Sp
 kd
 kH
 AB
-NL
+an
 wz
 ab
 IB
-aH
-aH
 "}
-(10,1,1) = {"
-aH
-aH
+(7,1,1) = {"
 IB
 MC
 Gs
@@ -1896,22 +1815,18 @@ IB
 JY
 hT
 aD
-OP
+aw
 Zf
-qe
+aY
 IB
-qe
+aY
 IB
 IB
 Uv
 BB
 IB
-aH
-aH
 "}
-(11,1,1) = {"
-aH
-aH
+(8,1,1) = {"
 IB
 IB
 Uj
@@ -1922,78 +1837,66 @@ bk
 IB
 OH
 aD
-bf
-FQ
-qT
-ac
-lg
-an
+bc
+bo
+bz
+bx
+ad
+as
 IB
 Co
 IB
 IB
-aH
-aH
 "}
-(12,1,1) = {"
-aH
-aH
-aH
+(9,1,1) = {"
+bf
 aS
-gY
+cj
 IB
 dA
 Ti
 Jj
-UF
+bT
 ah
 bi
-az
-dB
-Ne
+be
+bD
+bw
+by
+bw
 ae
-Ne
-Qo
 IB
-aU
+aq
 aS
-aH
-aH
-aH
+bf
 "}
-(13,1,1) = {"
-aH
-aH
-aH
-aH
-aH
+(10,1,1) = {"
+bf
+bf
+bf
 IB
 lr
 Mc
 gX
-aa
+bX
 hT
 bi
-vp
+bW
 Zf
-Zf
+bv
 IB
 IB
 IB
 IB
-aH
-aH
-aH
-aH
-aH
+bf
+bf
+bf
 "}
-(14,1,1) = {"
-aH
-aH
-aH
-aH
-aH
-aH
+(11,1,1) = {"
+bf
+bf
+bf
+bf
 Zf
 hS
 HC
@@ -2001,379 +1904,299 @@ IB
 hf
 Ni
 IB
-GP
-vS
-ol
+aM
+aG
+br
 IB
 IB
-aH
-aH
-aH
-aH
-aH
-aH
+bf
+bf
+bf
+bf
 "}
-(15,1,1) = {"
-aH
-aH
-aH
-aH
-aH
-aH
+(12,1,1) = {"
+ck
+bf
+bf
+bf
 Zf
-Ul
-Hn
+bU
+ce
 IB
 ZX
-bi
-aQ
-SL
-Fa
-Wt
-ay
-IB
-aH
-aH
-aH
-aH
-aH
-aH
+ca
+bK
+ac
+aI
+au
+af
+ax
+bf
+bf
+bf
+bf
 "}
-(16,1,1) = {"
-aH
-aH
-aH
-aH
-aH
-aH
+(13,1,1) = {"
+bf
+bf
+bf
+bf
 Zf
-tm
+ch
 ww
-aa
+bX
 gW
 bi
-wS
-Yu
-Yf
-rk
-yl
+bL
+aR
+aJ
+aC
+ai
 IB
-aH
-aH
-aH
-aH
-aH
-aH
+bf
+bf
+bf
+bf
 "}
-(17,1,1) = {"
-aH
-aH
-aH
-aH
-aH
-aH
+(14,1,1) = {"
+bf
+bf
+bf
+bf
 aj
 IS
 OS
-aa
+bX
 hT
 bi
 IB
-df
-Sv
-YP
+aW
+aK
+aE
 IB
 aj
-aH
-aH
-aH
-aH
-aH
-aH
+bf
+bf
+bf
+bf
 "}
-(18,1,1) = {"
-aH
-aH
-aH
-aH
-aH
-aH
-IB
+(15,1,1) = {"
+bf
+bf
+bf
+bf
+ax
 Zf
 IB
 Zf
-aa
+bX
+bP
+IB
+Zf
+Zf
+IB
+IB
+IB
+bf
+bf
+bf
+bf
+"}
+(16,1,1) = {"
+bf
+bf
+bf
+bf
+bf
 ax
 IB
-Zf
-Zf
-IB
-IB
-IB
-aH
-aH
-aH
-aH
-aH
-aH
-"}
-(19,1,1) = {"
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-IB
-IB
-ad
+bG
 Sf
-aA
+bF
 Zf
+bE
 aL
+aA
+IB
+bf
+bf
+bf
+bf
+bf
+"}
+(17,1,1) = {"
+bf
+bf
+bf
+bf
+bf
+ax
+bI
+bl
 at
-Jd
-IB
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-"}
-(20,1,1) = {"
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-IB
-Mn
-dF
-Wj
 ah
-aa
+bX
 zM
 zM
 zM
-wo
-aH
-aH
-aH
-aH
-aH
-aH
-aH
+bd
+bf
+bf
+bf
+bf
+bf
 "}
-(21,1,1) = {"
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-VO
-BA
-pL
-pL
+(18,1,1) = {"
+bf
+bf
+bf
+bf
+bf
+ci
+cf
+ay
+ay
 ah
-Gu
+bM
 er
 TQ
-aZ
+aQ
 IB
-aH
-aH
-aH
-aH
-aH
-aH
-aH
+bf
+bf
+bf
+bf
+bf
 "}
-(22,1,1) = {"
-aH
-aH
-aH
-aH
-aH
-aH
-aH
+(19,1,1) = {"
+bf
+bf
+bf
+bf
+bf
 IB
-dt
-dF
-qK
+bJ
+bl
+az
 ah
-NH
+bY
 zM
 zM
 zM
-wo
-aH
-aH
-aH
-aH
-aH
-aH
-aH
+bd
+bf
+bf
+bf
+bf
+bf
 "}
-(23,1,1) = {"
-aH
-aH
-aH
-aH
-aH
-aH
-aH
+(20,1,1) = {"
+bf
+bf
+bf
+bf
+bf
 aj
 IB
-ak
-Vx
+bH
+cb
 hH
 IB
 iE
-Lo
+bA
 Gc
 aj
-aH
-aH
-aH
-aH
-aH
-aH
-aH
+bf
+bf
+bf
+bf
+bf
 "}
-(24,1,1) = {"
-aH
-aH
-aH
-aH
-aH
-aH
-aH
+(21,1,1) = {"
+bf
+bf
+bf
+cg
+bf
 IB
 IB
 IB
-aa
-kN
+bX
+bQ
 Zf
 Zf
 Zf
 IB
 IB
-aH
-aH
-aH
-aH
-aH
-aH
-aH
+bf
+bf
+bf
+bf
+bf
 "}
-(25,1,1) = {"
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
+(22,1,1) = {"
+bf
+bf
+bf
+bf
+bf
+bf
 IB
-zr
-Vt
+bu
+cc
 Tt
 Pu
-aq
-aT
-IB
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-"}
-(26,1,1) = {"
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-IB
-IB
 aB
-Rb
-aw
-as
+bB
 IB
-IB
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
+bf
+bf
+bf
+bf
+bf
+bf
 "}
-(27,1,1) = {"
+(23,1,1) = {"
+bf
+bf
+bf
+bf
+bf
+bf
+IB
+IB
+bt
+bs
+aV
 aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
+IB
+IB
+bf
+bf
+bf
+bf
+bf
+bf
+"}
+(24,1,1) = {"
+bf
+bf
+bf
+bf
+bf
+bf
+cg
 IB
 aj
-aU
-aU
+aq
+aq
 aj
 IB
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-"}
-(28,1,1) = {"
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
-aH
+bf
+bf
+bf
+bf
+bf
+bf
+bf
 "}
