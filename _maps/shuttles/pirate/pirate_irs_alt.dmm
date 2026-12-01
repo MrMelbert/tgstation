@@ -46,7 +46,7 @@
 /obj/machinery/power/shuttle_engine/heater{
 	dir = 8
 	},
-/obj/structure/window/reinforced/tinted/spawner/directional/east,
+/obj/structure/window/reinforced/plasma/spawner/directional/east,
 /turf/open/floor/plating/airless{
 	dir = 8
 	},
@@ -161,7 +161,7 @@
 /obj/effect/turf_decal/stripes/line{
 	dir = 8
 	},
-/obj/effect/mapping_helpers/airlock/access/any/syndicate,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /obj/effect/mapping_helpers/airlock/cutaiwire,
 /obj/machinery/door/airlock/external/glass/ruin{
 	id_tag = "pirate_newirs_airlock"
@@ -217,7 +217,7 @@
 	},
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/effect/mapping_helpers/airlock/access/any/syndicate,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /obj/effect/mapping_helpers/airlock/cutaiwire,
 /obj/machinery/door/firedoor,
 /turf/open/floor/mineral/plastitanium,
@@ -315,7 +315,7 @@
 	name = "Armory"
 	},
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/effect/mapping_helpers/airlock/access/any/syndicate,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /obj/effect/mapping_helpers/airlock/cutaiwire,
 /obj/machinery/door/firedoor,
 /obj/effect/turf_decal/stripes/line{
@@ -363,7 +363,7 @@
 	dir = 8
 	},
 /turf/template_noop,
-/area/template_noop)
+/area/shuttle/pirate)
 "aX" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -412,7 +412,7 @@
 /obj/effect/turf_decal/stripes/line{
 	dir = 4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/syndicate,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /obj/effect/mapping_helpers/airlock/cutaiwire,
 /obj/structure/cable{
 	dir = 1
@@ -548,7 +548,7 @@
 	},
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/effect/mapping_helpers/airlock/access/any/syndicate,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /obj/effect/mapping_helpers/airlock/cutaiwire,
 /turf/open/floor/mineral/plastitanium/pod/dark{
 	dir = 1
@@ -559,9 +559,9 @@
 	launch_status = 0;
 	movement_force = list("KNOCKDOWN"=0,"THROW"=0);
 	name = "Pirate Ship";
-	port_direction = 4;
-	dir = 4;
-	preferred_direction = 2
+	port_direction = 1;
+	dir = 8;
+	preferred_direction = 4
 	},
 /turf/closed/wall/mineral/plastitanium,
 /area/shuttle/pirate)
@@ -715,7 +715,7 @@
 	},
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/effect/mapping_helpers/airlock/access/any/syndicate,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /obj/effect/mapping_helpers/airlock/cutaiwire,
 /obj/machinery/door/firedoor,
 /turf/open/floor/mineral/plastitanium,
@@ -727,7 +727,9 @@
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
 	dir = 1
 	},
-/turf/open/floor/plating,
+/turf/open/floor/mineral/plastitanium/pod/dark{
+	dir = 1
+	},
 /area/shuttle/pirate)
 "lr" = (
 /obj/effect/turf_decal/siding/blue{
@@ -794,7 +796,7 @@
 /obj/effect/turf_decal/stripes/line{
 	dir = 8
 	},
-/obj/effect/mapping_helpers/airlock/access/any/syndicate,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /obj/effect/mapping_helpers/airlock/cutaiwire,
 /obj/machinery/door/airlock/external/glass/ruin{
 	id_tag = "pirate_newirs_airlock"
@@ -961,7 +963,7 @@
 /obj/machinery/door/airlock/grunge{
 	name = "Armory"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/syndicate,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /obj/effect/mapping_helpers/airlock/cutaiwire,
 /obj/machinery/door/firedoor,
 /obj/effect/turf_decal/stripes/line{
@@ -1029,6 +1031,9 @@
 	},
 /turf/open/floor/engine,
 /area/shuttle/pirate)
+"DZ" = (
+/turf/template_noop,
+/area/shuttle/pirate)
 "Ek" = (
 /obj/machinery/door/airlock/external/glass/ruin{
 	id_tag = "pirate_newirs_airlock";
@@ -1041,7 +1046,7 @@
 /obj/effect/turf_decal/stripes/line{
 	dir = 8
 	},
-/obj/effect/mapping_helpers/airlock/access/any/syndicate,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /obj/effect/mapping_helpers/airlock/cutaiwire,
 /obj/effect/mapping_helpers/airlock/cyclelink_helper_multi{
 	cycle_id = "pirate_newirs_airlock"
@@ -1068,7 +1073,7 @@
 	},
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/effect/mapping_helpers/airlock/access/any/syndicate,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /obj/effect/mapping_helpers/airlock/cutaiwire,
 /obj/effect/turf_decal/stripes/line{
 	dir = 2
@@ -1103,7 +1108,7 @@
 	},
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/effect/mapping_helpers/airlock/access/any/syndicate,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /obj/effect/mapping_helpers/airlock/cutaiwire,
 /obj/machinery/door/firedoor,
 /obj/effect/turf_decal/stripes/line{
@@ -1156,7 +1161,7 @@
 /obj/effect/turf_decal/stripes/line{
 	dir = 8
 	},
-/obj/effect/mapping_helpers/airlock/access/any/syndicate,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /obj/effect/mapping_helpers/airlock/cutaiwire,
 /obj/machinery/door/airlock/external/glass/ruin{
 	id_tag = "pirate_newirs_airlock"
@@ -1296,7 +1301,7 @@
 	},
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/effect/mapping_helpers/airlock/access/any/syndicate,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/open/floor/mineral/plastitanium/pod/dark{
 	dir = 1
 	},
@@ -1461,7 +1466,7 @@
 	},
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/effect/mapping_helpers/airlock/access/any/syndicate,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /obj/effect/mapping_helpers/airlock/cutaiwire,
 /obj/effect/turf_decal/siding/blue{
 	dir = 8
@@ -1489,7 +1494,7 @@
 	},
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/effect/mapping_helpers/airlock/access/any/syndicate,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /obj/effect/mapping_helpers/airlock/cutaiwire,
 /obj/machinery/door/firedoor,
 /turf/open/floor/mineral/titanium/blue,
@@ -1588,7 +1593,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/structure/cable,
 /obj/effect/turf_decal/stripes/line,
-/obj/effect/mapping_helpers/airlock/access/any/syndicate,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /obj/effect/mapping_helpers/airlock/cutaiwire,
 /obj/machinery/door/firedoor,
 /obj/effect/turf_decal/siding/dark{
@@ -1626,7 +1631,9 @@
 /turf/open/floor/engine/hull,
 /area/shuttle/pirate)
 "ZQ" = (
-/turf/open/floor/plating/airless,
+/turf/open/floor/plating/airless{
+	dir = 8
+	},
 /area/shuttle/pirate)
 "ZX" = (
 /obj/effect/turf_decal/stripes/line{
@@ -1776,7 +1783,7 @@ aH
 aH
 aH
 aH
-aH
+DZ
 aV
 IB
 IB
@@ -1792,7 +1799,7 @@ IB
 IB
 IB
 IB
-aH
+DZ
 aV
 aH
 aH
@@ -1801,7 +1808,7 @@ aH
 (7,1,1) = {"
 aH
 aH
-aj
+aS
 ZQ
 ZQ
 IB
@@ -1820,7 +1827,7 @@ Kd
 IB
 ZQ
 ZQ
-aj
+aS
 aH
 aH
 "}
