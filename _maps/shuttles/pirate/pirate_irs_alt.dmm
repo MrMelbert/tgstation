@@ -26,7 +26,6 @@
 "ad" = (
 /obj/machinery/suit_storage_unit/standard_unit,
 /obj/effect/turf_decal/bot/right,
-/obj/item/radio/intercom/directional/west,
 /obj/machinery/light/small/cyan/directional/west,
 /turf/open/floor/mineral/plastitanium/pod/light,
 /area/shuttle/pirate)
@@ -75,7 +74,6 @@
 "ak" = (
 /obj/machinery/suit_storage_unit/standard_unit,
 /obj/effect/turf_decal/bot/left,
-/obj/machinery/firealarm/directional/east,
 /obj/machinery/light/small/cyan/directional/east,
 /turf/open/floor/mineral/plastitanium/pod/light,
 /area/shuttle/pirate)
@@ -191,6 +189,7 @@
 	dir = 4
 	},
 /obj/machinery/light/small/directional/west,
+/obj/machinery/digital_clock/directional/west,
 /turf/open/floor/mineral/titanium/white,
 /area/shuttle/pirate)
 "av" = (
@@ -254,6 +253,7 @@
 /obj/effect/turf_decal/siding/dark/corner{
 	dir = 4
 	},
+/obj/machinery/firealarm/directional/south,
 /turf/open/floor/mineral/plastitanium,
 /area/shuttle/pirate)
 "aB" = (
@@ -284,7 +284,6 @@
 /obj/effect/turf_decal/siding/white{
 	dir = 4
 	},
-/obj/item/radio/intercom/directional/north,
 /obj/machinery/newscaster/directional/west,
 /turf/open/floor/mineral/titanium/white,
 /area/shuttle/pirate)
@@ -377,6 +376,7 @@
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
 	dir = 1
 	},
+/obj/item/radio/intercom/directional/south,
 /turf/open/floor/mineral/titanium,
 /area/shuttle/pirate)
 "ba" = (
@@ -501,6 +501,7 @@
 "dt" = (
 /obj/machinery/suit_storage_unit/standard_unit,
 /obj/effect/turf_decal/bot/left,
+/obj/machinery/digital_clock/directional/north,
 /turf/open/floor/mineral/plastitanium/pod/light,
 /area/shuttle/pirate)
 "dA" = (
@@ -1172,6 +1173,8 @@
 /obj/effect/turf_decal/siding/white{
 	dir = 4
 	},
+/obj/machinery/airalarm/directional/south,
+/obj/effect/mapping_helpers/airalarm/syndicate_access,
 /turf/open/floor/mineral/titanium/white,
 /area/shuttle/pirate)
 "Jj" = (
@@ -1244,6 +1247,7 @@
 "Mn" = (
 /obj/machinery/suit_storage_unit/standard_unit,
 /obj/effect/turf_decal/bot/right,
+/obj/item/radio/intercom/directional/north,
 /turf/open/floor/mineral/plastitanium/pod/light,
 /area/shuttle/pirate)
 "MC" = (
