@@ -642,7 +642,6 @@
 	},
 /area/shuttle/pirate)
 "bA" = (
-/obj/effect/spawner/structure/window/survival_pod,
 /obj/effect/mob_spawn/ghost_role/human/pirate/irs{
 	dir = 8
 	},
