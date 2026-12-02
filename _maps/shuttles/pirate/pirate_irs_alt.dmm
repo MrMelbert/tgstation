@@ -116,6 +116,7 @@
 	dir = 4;
 	name = "Window Shutters"
 	},
+/obj/effect/spawner/structure/window/survival_pod,
 /turf/open/floor/plating,
 /area/shuttle/pirate)
 "ar" = (
@@ -169,10 +170,6 @@
 "aw" = (
 /obj/effect/turf_decal/stripes/corner,
 /obj/effect/turf_decal/siding/dark/corner,
-/turf/closed/wall/mineral/plastitanium,
-/area/shuttle/pirate)
-"ax" = (
-/obj/effect/spawner/structure/window/survival_pod,
 /turf/closed/wall/mineral/plastitanium,
 /area/shuttle/pirate)
 "ay" = (
@@ -376,6 +373,7 @@
 	dir = 8;
 	name = "Brig Shutters"
 	},
+/obj/effect/spawner/structure/window/survival_pod,
 /turf/open/floor/plating{
 	dir = 8
 	},
@@ -433,6 +431,7 @@
 	dir = 2;
 	name = "Window Shutters"
 	},
+/obj/effect/spawner/structure/window/survival_pod,
 /turf/open/floor/plating,
 /area/shuttle/pirate)
 "be" = (
@@ -602,10 +601,6 @@
 /obj/machinery/light/small/dim/directional/west,
 /turf/open/floor/mineral/plastitanium/pod/dark,
 /area/shuttle/pirate)
-"bv" = (
-/obj/effect/spawner/structure/window/survival_pod,
-/turf/closed/wall/mineral/plastitanium/nodiagonal,
-/area/shuttle/pirate)
 "bw" = (
 /obj/structure/cable{
 	dir = 1
@@ -658,7 +653,6 @@
 /turf/open/floor/mineral/titanium/white,
 /area/shuttle/pirate)
 "bB" = (
-/obj/effect/spawner/structure/window/survival_pod,
 /obj/machinery/computer/monitor{
 	dir = 1
 	},
@@ -682,6 +676,7 @@
 	dir = 8;
 	name = "Window Shutters"
 	},
+/obj/effect/spawner/structure/window/survival_pod,
 /turf/open/floor/plating,
 /area/shuttle/pirate)
 "bD" = (
@@ -693,6 +688,7 @@
 	dir = 1;
 	name = "Brig Shutters"
 	},
+/obj/effect/spawner/structure/window/survival_pod,
 /turf/open/floor/plating{
 	dir = 8
 	},
@@ -954,7 +950,6 @@
 	},
 /area/shuttle/pirate)
 "bW" = (
-/obj/effect/spawner/structure/window/survival_pod,
 /obj/effect/turf_decal/stripes/corner{
 	dir = 8
 	},
@@ -968,6 +963,7 @@
 	dir = 1
 	},
 /obj/machinery/door/firedoor,
+/obj/effect/spawner/structure/window/survival_pod,
 /turf/open/floor/plating{
 	dir = 8
 	},
@@ -977,26 +973,16 @@
 	dir = 1
 	},
 /obj/machinery/door/firedoor,
+/obj/effect/spawner/structure/window/survival_pod,
 /turf/open/floor/plating,
 /area/shuttle/pirate)
 "bZ" = (
-/obj/effect/spawner/structure/window/survival_pod,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/structure/cable,
 /turf/open/floor/mineral/plastitanium,
 /area/shuttle/pirate)
-"ca" = (
-/obj/effect/spawner/structure/window/survival_pod,
-/obj/structure/cable{
-	dir = 1
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/turf/open/floor/mineral/plastitanium,
-/area/shuttle/pirate)
 "cb" = (
-/obj/effect/spawner/structure/window/survival_pod,
 /obj/effect/turf_decal/stripes/line{
 	dir = 9
 	},
@@ -1006,7 +992,6 @@
 /turf/open/floor/mineral/plastitanium,
 /area/shuttle/pirate)
 "cc" = (
-/obj/effect/spawner/structure/window/survival_pod,
 /obj/structure/chair/comfy/shuttle{
 	dir = 4
 	},
@@ -1026,12 +1011,12 @@
 	},
 /area/shuttle/pirate)
 "ce" = (
+/obj/effect/spawner/structure/window/survival_pod,
 /turf/open/floor/plating{
 	dir = 8
 	},
 /area/shuttle/pirate)
 "cf" = (
-/obj/effect/spawner/structure/window/survival_pod,
 /obj/structure/cable{
 	dir = 1
 	},
@@ -1039,12 +1024,7 @@
 /obj/effect/turf_decal/bot,
 /turf/open/floor/mineral/plastitanium/pod/dark,
 /area/shuttle/pirate)
-"cg" = (
-/obj/effect/spawner/structure/window/survival_pod,
-/turf/template_noop,
-/area/template_noop)
 "ch" = (
-/obj/effect/spawner/structure/window/survival_pod,
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
 	dir = 8
 	},
@@ -1063,6 +1043,7 @@
 	dir = 1;
 	name = "Window Shutters"
 	},
+/obj/effect/spawner/structure/window/survival_pod,
 /turf/open/floor/plating,
 /area/shuttle/pirate)
 "cj" = (
@@ -1074,16 +1055,11 @@
 	dir = 4;
 	name = "Window Shutters"
 	},
+/obj/effect/spawner/structure/window/survival_pod,
 /turf/open/floor/plating{
 	dir = 1
 	},
 /area/shuttle/pirate)
-"ck" = (
-/obj/effect/spawner/structure/window/survival_pod{
-	dir = 1
-	},
-/turf/template_noop,
-/area/template_noop)
 "dA" = (
 /obj/structure/table/optable,
 /obj/machinery/vitals_reader/advanced/directional/north,
@@ -1883,7 +1859,7 @@ hT
 bi
 bW
 Zf
-bv
+Zf
 IB
 IB
 IB
@@ -1915,7 +1891,7 @@ bf
 bf
 "}
 (12,1,1) = {"
-ck
+bf
 bf
 bf
 bf
@@ -1924,13 +1900,13 @@ bU
 ce
 IB
 ZX
-ca
+bi
 bK
 ac
 aI
 au
 af
-ax
+IB
 bf
 bf
 bf
@@ -1985,7 +1961,7 @@ bf
 bf
 bf
 bf
-ax
+IB
 Zf
 IB
 Zf
@@ -2008,7 +1984,7 @@ bf
 bf
 bf
 bf
-ax
+IB
 IB
 bG
 Sf
@@ -2030,7 +2006,7 @@ bf
 bf
 bf
 bf
-ax
+IB
 bI
 bl
 at
@@ -2116,7 +2092,7 @@ bf
 bf
 bf
 bf
-cg
+bf
 bf
 IB
 IB
@@ -2185,7 +2161,7 @@ bf
 bf
 bf
 bf
-cg
+bf
 IB
 aj
 aq
